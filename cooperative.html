@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Qui sommes-nous ? – La Traction</title>
-<meta name="description" content="La coopérative La Traction à Lille : histoire, valeurs, gouvernance et membres.">
+<meta name="description" content="La Traction, SCIC née en 2023 à Fives (Lille) : histoire, manifeste, équipe, gouvernance et sociétaires de la coopérative.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
 <script>document.documentElement.className+=" js"</script>
-<link rel="stylesheet" href="css/style.css?v=20261123e">
+<link rel="stylesheet" href="css/style.css?v=20261202f">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -26,11 +26,19 @@
     <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span></button>
     <nav class="nav" id="nav" aria-label="Navigation principale">
       <ul>
-        <li><a href="boutique.html">La boutique</a></li>
+        <li class="has-sub">
+          <button class="sb" type="button" aria-expanded="false" aria-controls="sub-boutique">La boutique <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub" id="sub-boutique">
+            <li><a href="boutique.html">Présentation</a></li>
+            <li><a href="boutique-partenaires.html">Nos partenaires</a></li>
+            <li><a href="boutique-acces.html">S’y rendre</a></li>
+            <li><a href="louer-un-espace.html">Louer un espace</a></li>
+          </ul>
+        </li>
         <li class="has-sub">
           <button class="sb" type="button" aria-expanded="false" aria-controls="sub-atelier">L’atelier <span class="chev" aria-hidden="true">▾</span></button>
           <ul class="sub" id="sub-atelier">
-            <li><a href="atelier-rdv.html">RDV</a></li>
+            <li><a href="atelier-rdv.html">Prendre RDV</a></li>
             <li><a href="atelier-tarifs.html">Tarifs</a></li>
             <li><a href="bonus-reparation.html">Bonus réparation</a></li>
           </ul>
@@ -55,50 +63,65 @@
 
 <main id="contenu">
 <section class="phero brick" aria-labelledby="t-page">
-  <div class="wrap" data-speed=".06"><h1 id="t-page">Qui sommes-nous ?</h1><p>Un collectif d’habitants, d’artisans et de créateurs qui fait vivre un lieu commun à Lille.</p></div>
+  <div class="wrap" data-speed=".06"><h1 id="t-page">Qui sommes-nous ?</h1><p>Une coopérative lilloise née en 2023, portée par un réseau d’acteurs engagés dans l’économie sociale et solidaire.</p></div>
   <img class="phero-picto" src="img/logo-aimant.png" width="240" height="474" alt=""><svg class="phero-wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60C180 10 340 20 520 56S900 100 1100 60 1330 10 1440 40V100H0Z" fill="#FBF6EE"/></svg>
 </section>
 <section class="sec"><div class="wrap grid2" data-speed=".035">
   <div><h2>Notre histoire à Lille</h2>
-    <p class="intro">La Traction est née d’une envie simple : donner un lieu à celles et ceux qui veulent créer, réparer et faire durer ensemble.</p>
-    <p class="note">Texte à compléter avec l’histoire réelle du collectif.</p></div>
+    <p class="intro">La Traction est une société coopérative d’intérêt collectif (SCIC) née en 2023 dans le quartier de Fives, à Lille. Elle est portée par un réseau d’acteurs lillois engagés dans l’économie sociale et solidaire.</p>
+    <p>Elle est soutenue par des investisseurs citoyens (particuliers et clubs Cigales) et par les collectivités du territoire : la Région Hauts-de-France, la Métropole Européenne de Lille et la Ville de Lille.</p></div>
   <ul class="tl">
-    <li><strong>L’idée</strong>Des couturières, des artisans et des habitants se retrouvent autour d’un même constat : un vêtement se répare plutôt qu’il ne se jette.</li>
-    <li><strong>Le lieu</strong>Un atelier de couture et une boutique de créateurs ouvrent à Lille, à destination de tous.</li>
-    <li><strong>Le collectif</strong>La coopérative grandit avec ses membres, ses ateliers et ses événements.</li>
+    <li><strong>2023</strong>Naissance du projet, porté par des acteurs lillois de l’ESS dans l’écosystème du quartier de Fives.</li>
+    <li><strong>Un lieu, deux activités</strong>Un atelier textile labellisé Bonus réparation et une boutique partagée valorisant la fabrication artisanale locale.</li>
+    <li><strong>Aujourd’hui</strong>Vingt sociétaires au 30 septembre 2026 et une soixantaine de structures impliquées : micro-entreprises, associations, sociétés…</li>
   </ul>
 </div></section>
 <section class="sec illu-sec"><div class="wrap">
   <figure class="illu"><img src="img/illustration-la-traction.jpg" alt="Illustration de La Traction : la boutique de créateurs et l’atelier couture, côte à côte" width="1536" height="1024" loading="lazy">
-    <figcaption>La boutique des créateurs et l’atelier couture, réunis sous le même toit.</figcaption></figure>
+    <figcaption>La boutique partagée et l’atelier textile, réunis sous le même toit.</figcaption></figure>
 </div></section>
-<section class="sec alt"><div class="wrap" data-speed="-.035"><h2>Nos valeurs</h2>
+<section class="sec alt"><div class="wrap" data-speed="-.035"><h2>Notre manifeste</h2>
+  <p class="intro">Notre coopérative raconte une transition.</p>
   <div class="grid3">
-    <article class="tile" style="--c:var(--brick)"><img src="img/picto-faire-durer.png" width="204" height="300" alt=""><h3>Faire durer</h3><p>Prolonger la vie des vêtements, valoriser les savoir-faire et la création locale.</p></article>
-    <article class="tile" style="--c:var(--cobalt)"><img src="img/picto-reparer.png" width="230" height="300" alt=""><h3>Partager</h3><p>Mutualiser les machines, la boutique et les compétences.</p></article>
-    <article class="tile" style="--c:var(--mustard)"><img src="img/logo-aimant.png" width="240" height="474" alt=""><h3>Coopérer</h3><p>Décider ensemble, dans l’esprit de l’économie sociale et solidaire.</p></article>
+    <article class="tile" style="--c:var(--brick)"><img src="img/picto-creer.png" width="204" height="300" alt=""><h3>Créer et innover</h3><ul><li>Valoriser les savoir-faire et la fabrication locale, transmettre les gestes artisanaux d’hier et de demain.</li><li>Produire autrement : d’une production mondialisée vers une production relocalisée et coopérative.</li><li>Innover dans l’organisation : produire selon les besoins, avec des marques ouvertes et des modèles contributifs.</li></ul></article>
+    <article class="tile" style="--c:var(--cobalt)"><img src="img/picto-reparer.png" width="230" height="300" alt=""><h3>Réparer</h3><ul><li>Promouvoir la réparation comme levier écologique et économique.</li><li>Passer d’une économie du jetable à une économie du soin et de la durée, compétitive face à la fast-fashion.</li></ul></article>
+    <article class="tile" style="--c:var(--mustard)"><img src="img/picto-faire-durer.png" width="204" height="300" alt=""><h3>Faire durer</h3><ul><li>Encourager une consommation responsable et durable, par la réparabilité et un modèle serviciel qui s’affranchit de la possession.</li><li>Sortir d’un modèle industriel uniforme pour coopérer entre savoir-faire locaux, avec le consomm’acteur.</li></ul></article>
   </div></div></section>
-<section class="sec"><div class="wrap grid2" data-speed=".035">
-  <div class="panel"><h3>Gouvernance</h3><p>La Traction est une coopérative de l’économie sociale et solidaire : une personne, une voix. Les membres se réunissent en assemblée pour orienter le projet, voter le budget et choisir les priorités.</p><p class="note" style="margin:1rem 0 0">Statut juridique et composition des collèges à préciser.</p></div>
-  <div class="panel"><h3>Qui sont les membres ?</h3><ul><li>Des artisans et des créateurs</li><li>Des habitants et des usagers de l’atelier</li><li>Des bénévoles</li><li>Des partenaires du territoire</li></ul></div>
+<section class="sec"><div class="wrap" data-speed=".035"><h2>L’équipe opérationnelle</h2>
+  <div class="team-groups">
+    <div class="tgroup c-brick"><h3>Boutique partagée</h3><div class="people">
+      <figure class="person"><img src="img/equipe/lea-gourssol.png" width="336" height="336" alt="Léa Gourssol" loading="lazy"><figcaption><strong>Léa Gourssol</strong><span>Accueil et vente</span></figcaption></figure>
+      <figure class="person"><img src="img/equipe/emilie-pariente.png" width="336" height="336" alt="Emilie Pariente" loading="lazy"><figcaption><strong>Emilie Pariente</strong><span>Coordination boutique</span></figcaption></figure>
+    </div><p class="plus">+ 5 contributrices en vente</p></div>
+    <div class="tgroup c-mustard"><h3>Coordination</h3><div class="people">
+      <figure class="person"><img src="img/equipe/justine-faiderbe.png" width="336" height="336" alt="Justine Faiderbe" loading="lazy"><figcaption><strong>Justine Faiderbe</strong><span>Coordination générale</span></figcaption></figure>
+    </div><p class="plus">Coordination textile</p></div>
+    <div class="tgroup c-cobalt"><h3>Plateau textile</h3><div class="people">
+      <figure class="person"><img src="img/equipe/virginie-bigear.png" width="336" height="336" alt="Virginie Bigear" loading="lazy"><figcaption><strong>Virginie Bigear</strong><span>Couturière retoucheuse professionnelle</span></figcaption></figure>
+    </div><p class="plus">+ 1 contributrice en couture pro</p></div>
+  </div>
 </div></section>
-<section class="cta-band"><div data-speed=".04"><h2>Envie de rejoindre l’aventure ?</h2><p>Adhérent, bénévole ou artisan : il y a une place pour vous.</p><a class="btn" href="rejoindre.html">Rejoindre le collectif</a></div></section>
+<section class="sec alt"><div class="wrap" data-speed="-.035"><h2>Gouvernance</h2>
+  <p class="intro">La Traction est une société coopérative d’intérêt collectif : une personne, une voix. Son conseil d’administration réunit :</p>
+  <div class="people ca">
+    <figure class="person"><img src="img/equipe/laurent-courouble.png" width="336" height="336" alt="Laurent Courouble" loading="lazy"><figcaption><strong>Laurent Courouble</strong><span>Président de la SCIC</span></figcaption></figure>
+    <figure class="person"><img src="img/equipe/el-market.png" width="336" height="336" alt="El Market" loading="lazy"><figcaption><strong>El Market</strong></figcaption></figure>
+    <figure class="person is-logo"><img src="img/equipe/letiquette.png" width="336" height="336" alt="Logo de L’Étiquette" loading="lazy"><figcaption><strong>L’Étiquette</strong></figcaption></figure>
+    <figure class="person"><img src="img/equipe/axelle-turk.png" width="336" height="336" alt="Axelle Türk" loading="lazy"><figcaption><strong>Axelle Türk</strong></figcaption></figure>
+    <figure class="person"><img src="img/equipe/anthony-jaugeard.png" width="336" height="336" alt="Anthony Jaugeard" loading="lazy"><figcaption><strong>Anthony Jaugeard</strong></figcaption></figure>
+    <figure class="person is-logo"><img src="img/equipe/cigales.png" width="336" height="336" alt="Logo des Cigales Hauts-de-France" loading="lazy"><figcaption><strong>Club Cigales</strong><span>Les Ailes en Nord</span></figcaption></figure>
+    <figure class="person"><img src="img/equipe/justine-faiderbe.png" width="336" height="336" alt="Justine Faiderbe" loading="lazy"><figcaption><strong>Justine Faiderbe</strong></figcaption></figure>
+  </div>
+</div></section>
+<section class="sec"><div class="wrap" data-speed=".035"><h2>Nos sociétaires</h2>
+  <p class="intro">Vingt sociétaires au 30 septembre 2026 : des structures de l’ESS, des artisans, des commerces et des citoyens engagés.</p>
+  <figure class="soc-band"><img src="img/societaires.png" width="1853" height="612" loading="lazy" alt="Logos des sociétaires : Les Petites Fivoises, El Market, Co-porteurs, L’Étiquette, Cigales Hauts-de-France, TAF by Citéo, Bewood, Grands Ensemble, Studio ATK, Biglemoi librairie-café, ID-Tiss, Juliette Polselli, Les Tinctoriales, Canon!"></figure>
+  <p class="soc-more">Avec Anthony Jaugeard, Virginie Bigear et Bérengère Leprêtre.</p>
+</div></section>
+<section class="cta-band"><div data-speed=".04"><h2>Envie de rejoindre l’aventure ?</h2><p>Créateur ou futur sociétaire : il y a une place pour vous.</p><a class="btn" href="rejoindre.html">Rejoindre le collectif</a></div></section>
 </main>
 
-<!-- Financeurs : un <li> par logo. Déposer les logos (PNG ou SVG à fond transparent) dans img/partenaires/ -->
-<section class="partners" aria-label="Nos financeurs">
-  <div class="wrap">
-    <ul class="plist">
-      <li><img src="img/partenaires/mel.png" alt="Métropole Européenne de Lille" width="324" height="400" data-logo></li>
-    </ul>
-  </div>
-</section>
-
 <footer>
-  <svg class="ft-waves" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 200V96C140 62 300 88 430 142S580 190 620 200Z" fill="#2D3BE3"/>
-    <path d="M560 200C690 96 850 74 1010 104S1320 120 1440 56V200Z" fill="#E5A93B"/>
-  </svg>
   <div class="ft">
     <div class="cols">
       <div class="brand">
@@ -107,6 +130,9 @@
       </div>
       <div><h3>Explorer</h3><ul>
         <li><a href="boutique.html">La boutique</a></li>
+        <li><a href="boutique-partenaires.html">Nos partenaires</a></li>
+        <li><a href="boutique-acces.html">S’y rendre</a></li>
+        <li><a href="louer-un-espace.html">Louer un espace</a></li>
         <li><a href="atelier-rdv.html">Atelier : RDV</a></li>
         <li><a href="atelier-tarifs.html">Atelier : tarifs</a></li>
         <li><a href="bonus-reparation.html">Bonus réparation</a></li></ul></div>
@@ -121,10 +147,11 @@
           <li><a href="https://www.linkedin.com/company/coop%C3%A9rative-la-traction/" target="_blank" rel="noopener" aria-label="LinkedIn de La Traction (nouvel onglet)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16.5M8 7.6v.01M11.5 16.5v-6M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6v3.5"/></svg></a></li>
         </ul></div>
     </div>
+    <div class="credits">Photos : La Traction · Site web créé par <a href="https://www.belletramestudio.com" target="_blank" rel="noopener">Belle trame Studio</a> · Hébergement éthique : <a href="https://www.infomaniak.com/fr" target="_blank" rel="noopener">Infomaniak</a></div>
     <div class="legal">© 2026 La Traction, coopérative à Lille · <a href="mentions-legales.html">Mentions légales</a></div>
   </div>
 </footer>
 
-<script src="js/main.js?v=20261123e"></script>
+<script src="js/main.js?v=20261202f"></script>
 </body>
 </html>

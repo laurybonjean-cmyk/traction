@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
 <script>document.documentElement.className+=" js"</script>
-<link rel="stylesheet" href="css/style.css?v=20261123e">
+<link rel="stylesheet" href="css/style.css?v=20261202f">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -26,11 +26,19 @@
     <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span></button>
     <nav class="nav" id="nav" aria-label="Navigation principale">
       <ul>
-        <li><a href="boutique.html">La boutique</a></li>
+        <li class="has-sub">
+          <button class="sb" type="button" aria-expanded="false" aria-controls="sub-boutique">La boutique <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub" id="sub-boutique">
+            <li><a href="boutique.html">Présentation</a></li>
+            <li><a href="boutique-partenaires.html">Nos partenaires</a></li>
+            <li><a href="boutique-acces.html">S’y rendre</a></li>
+            <li><a href="louer-un-espace.html">Louer un espace</a></li>
+          </ul>
+        </li>
         <li class="has-sub">
           <button class="sb" type="button" aria-expanded="false" aria-controls="sub-atelier">L’atelier <span class="chev" aria-hidden="true">▾</span></button>
           <ul class="sub" id="sub-atelier">
-            <li><a href="atelier-rdv.html">RDV</a></li>
+            <li><a href="atelier-rdv.html">Prendre RDV</a></li>
             <li><a href="atelier-tarifs.html">Tarifs</a></li>
             <li><a href="bonus-reparation.html">Bonus réparation</a></li>
           </ul>
@@ -67,8 +75,8 @@
   <button class="btn" type="submit">Préparer mon message</button>
 </form><div class="sent" id="s-contact" role="status"><h3>Votre demande est prête</h3><p>Vérifiez le récapitulatif puis envoyez-le depuis votre messagerie.</p><pre></pre><a class="btn" href="#">Envoyer par e-mail</a><p style="margin:1rem 0 0">Le bouton ne s’ouvre pas ? Copiez ce texte et envoyez-le à <strong class="addr"></strong>.</p></div></div>
   <div>
-    <div class="panel"><h3>Coordonnées</h3><p class="note">Téléphone, horaires et accès à compléter par la coopérative.</p>
-      <dl class="dl"><dt>Adresse</dt><dd>19 passage de l’Internationale, 59800 Lille</dd><dt>E-mail</dt><dd><a href="mailto:coop.latraction@gmail.com">coop.latraction@gmail.com</a></dd><dt>Téléphone</dt><dd>[Numéro à compléter]</dd><dt>Horaires</dt><dd>[Horaires à compléter]</dd><dt>Accès</dt><dd>[Transports, vélo, stationnement]</dd></dl></div>
+    <div class="panel"><h3>Coordonnées</h3><p class="note">Téléphone à compléter par la coopérative.</p>
+      <dl class="dl"><dt>Adresse</dt><dd>19 passage de l’Internationale, 59800 Lille</dd><dt>E-mail</dt><dd><a href="mailto:coop.latraction@gmail.com">coop.latraction@gmail.com</a></dd><dt>Téléphone</dt><dd>[Numéro à compléter]</dd><dt>Horaires</dt><dd>Du mercredi au vendredi de 12 h à 19 h, samedi de 10 h à 19 h</dd><dt>Accès</dt><dd>Transports en commun : arrêt Marbrerie (ligne 1)</dd></dl></div>
     <div class="map gmap" style="margin-top:1.5rem" data-src="https://www.google.com/maps?q=19%20passage%20de%20l%27Internationale%2C%2059800%20Lille&amp;output=embed">
       <div class="gmap-ph">
         <img src="img/logo-aimant.png" width="240" height="474" alt="">
@@ -82,20 +90,7 @@
 </div></section>
 </main>
 
-<!-- Financeurs : un <li> par logo. Déposer les logos (PNG ou SVG à fond transparent) dans img/partenaires/ -->
-<section class="partners" aria-label="Nos financeurs">
-  <div class="wrap">
-    <ul class="plist">
-      <li><img src="img/partenaires/mel.png" alt="Métropole Européenne de Lille" width="324" height="400" data-logo></li>
-    </ul>
-  </div>
-</section>
-
 <footer>
-  <svg class="ft-waves" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 200V96C140 62 300 88 430 142S580 190 620 200Z" fill="#2D3BE3"/>
-    <path d="M560 200C690 96 850 74 1010 104S1320 120 1440 56V200Z" fill="#E5A93B"/>
-  </svg>
   <div class="ft">
     <div class="cols">
       <div class="brand">
@@ -104,6 +99,9 @@
       </div>
       <div><h3>Explorer</h3><ul>
         <li><a href="boutique.html">La boutique</a></li>
+        <li><a href="boutique-partenaires.html">Nos partenaires</a></li>
+        <li><a href="boutique-acces.html">S’y rendre</a></li>
+        <li><a href="louer-un-espace.html">Louer un espace</a></li>
         <li><a href="atelier-rdv.html">Atelier : RDV</a></li>
         <li><a href="atelier-tarifs.html">Atelier : tarifs</a></li>
         <li><a href="bonus-reparation.html">Bonus réparation</a></li></ul></div>
@@ -118,11 +116,12 @@
           <li><a href="https://www.linkedin.com/company/coop%C3%A9rative-la-traction/" target="_blank" rel="noopener" aria-label="LinkedIn de La Traction (nouvel onglet)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16.5M8 7.6v.01M11.5 16.5v-6M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6v3.5"/></svg></a></li>
         </ul></div>
     </div>
+    <div class="credits">Photos : La Traction · Site web créé par <a href="https://www.belletramestudio.com" target="_blank" rel="noopener">Belle trame Studio</a> · Hébergement éthique : <a href="https://www.infomaniak.com/fr" target="_blank" rel="noopener">Infomaniak</a></div>
     <div class="legal">© 2026 La Traction, coopérative à Lille · <a href="mentions-legales.html">Mentions légales</a></div>
   </div>
 </footer>
 
-<script src="js/main.js?v=20261123e"></script>
-<script src="js/forms.js?v=20261123e"></script>
+<script src="js/main.js?v=20261202f"></script>
+<script src="js/forms.js?v=20261202f"></script>
 </body>
 </html>

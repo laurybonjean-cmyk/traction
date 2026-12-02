@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
 <script>document.documentElement.className+=" js"</script>
-<link rel="stylesheet" href="css/style.css?v=20261123e">
+<link rel="stylesheet" href="css/style.css?v=20261202f">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -26,11 +26,19 @@
     <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span></button>
     <nav class="nav" id="nav" aria-label="Navigation principale">
       <ul>
-        <li><a href="boutique.html">La boutique</a></li>
+        <li class="has-sub">
+          <button class="sb" type="button" aria-expanded="false" aria-controls="sub-boutique">La boutique <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub" id="sub-boutique">
+            <li><a href="boutique.html">Présentation</a></li>
+            <li><a href="boutique-partenaires.html">Nos partenaires</a></li>
+            <li><a href="boutique-acces.html">S’y rendre</a></li>
+            <li><a href="louer-un-espace.html">Louer un espace</a></li>
+          </ul>
+        </li>
         <li class="has-sub">
           <button class="sb current" type="button" aria-expanded="false" aria-controls="sub-atelier">L’atelier <span class="chev" aria-hidden="true">▾</span></button>
           <ul class="sub" id="sub-atelier">
-            <li><a href="atelier-rdv.html" aria-current="page">RDV</a></li>
+            <li><a href="atelier-rdv.html" aria-current="page">Prendre RDV</a></li>
             <li><a href="atelier-tarifs.html">Tarifs</a></li>
             <li><a href="bonus-reparation.html">Bonus réparation</a></li>
           </ul>
@@ -55,54 +63,43 @@
 
 <main id="contenu">
 <section class="phero cobalt" aria-labelledby="t-page">
-  <div class="wrap" data-speed=".06"><h1 id="t-page">Prendre rendez-vous à l’atelier couture</h1><p>Une retouche, une réparation, une machine à réserver ou un cours à suivre : dites-nous ce qu’il vous faut.</p></div>
+  <div class="wrap" data-speed=".06"><h1 id="t-page">Prendre rendez-vous à l’atelier couture</h1><p>Une réparation, une retouche ou une confection sur mesure : réservez votre créneau en ligne.</p></div>
   <img class="phero-picto" src="img/picto-reparer.png" width="230" height="300" alt=""><svg class="phero-wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60C180 10 340 20 520 56S900 100 1100 60 1330 10 1440 40V100H0Z" fill="#FBF6EE"/></svg>
 </section>
 <section class="sec"><div class="wrap grid2" data-speed=".035">
-  <div class="panel"><h3>Votre demande</h3><form class="form" id="f-rdv" data-mail="coop.latraction@gmail.com" data-subject="Demande de rendez-vous à l’atelier" data-sent="s-rdv" novalidate>
-  <fieldset class="field"><legend>Je souhaite</legend><div class="opts">
-    <label><input type="radio" name="motif" value="reparation" required> Faire retoucher ou réparer un vêtement</label>
-    <label><input type="radio" name="motif" value="poste"> Réserver une machine à coudre</label>
-    <label><input type="radio" name="motif" value="atelier"> Participer à un cours de couture</label></div><span class="err">Choisissez une option.</span></fieldset>
-  <div class="field"><label for="objet">Vêtement ou projet</label><input id="objet" name="objet" type="text" required placeholder="Ex. jean troué, ourlet de pantalon, fermeture éclair à changer…"><span class="err">Ce champ est obligatoire.</span></div>
-  <div class="row2"><div class="field"><label for="date">Date souhaitée</label><input id="date" name="date" type="date" required ><span class="err">Ce champ est obligatoire.</span></div><div class="field"><label for="creneau">Créneau</label><select id="creneau" name="creneau" required><option value="">Choisir…</option><option>Matin</option><option>Après-midi</option><option>Indifférent</option></select><span class="err">Choisissez une option.</span></div></div>
-  <div class="row2"><div class="field"><label for="nom">Nom</label><input id="nom" name="nom" type="text" required ><span class="err">Ce champ est obligatoire.</span></div><div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" required ><span class="err">Saisissez une adresse e-mail valide.</span></div></div>
-  <div class="field"><label for="tel">Téléphone (facultatif)</label><input id="tel" name="tel" type="tel" ><span class="err">Ce champ est obligatoire.</span></div>
-  <div class="field"><label for="message">Précisions (facultatif)</label><textarea id="message" name="message"></textarea><span class="err">Ce champ est obligatoire.</span></div>
-  <p class="rgpd">Vos informations servent uniquement à vous répondre. <a href="mentions-legales.html#donnees">En savoir plus sur vos données</a>.</p>
-  <button class="btn" type="submit">Préparer ma demande</button>
-</form><div class="sent" id="s-rdv" role="status"><h3>Votre demande est prête</h3><p>Vérifiez le récapitulatif puis envoyez-le depuis votre messagerie.</p><pre></pre><a class="btn" href="#">Envoyer par e-mail</a><p style="margin:1rem 0 0">Le bouton ne s’ouvre pas ? Copiez ce texte et envoyez-le à <strong class="addr"></strong>.</p></div></div>
+  <div class="panel book">
+    <img src="img/picto-reparer.png" width="230" height="300" alt="">
+    <h3>Réservez votre créneau en ligne</h3>
+    <p>Choisissez le jour et l’heure qui vous conviennent dans notre agenda : la confirmation arrive directement par e-mail.</p>
+    <p><a class="btn" href="https://cal.com/cooperativelatraction" target="_blank" rel="noopener">Prendre rendez-vous</a></p>
+    <p class="book-note">La réservation s’ouvre sur Cal.com, dans un nouvel onglet. Une question avant de réserver ? <a href="contact.html">Écrivez-nous</a>.</p>
+  </div>
   <div>
     <h2>Comment ça se passe</h2>
     <ol class="steps">
-      <li><strong>Vous nous écrivez</strong>Remplissez le formulaire avec votre vêtement ou votre projet et vos disponibilités.</li>
-      <li><strong>Nous confirmons</strong>Nous vous répondons par e-mail pour fixer le créneau.</li>
+      <li><strong>Vous réservez</strong>Choisissez votre créneau en ligne dans notre agenda.</li>
+      <li><strong>Vous recevez la confirmation</strong>Un e-mail récapitule votre rendez-vous.</li>
       <li><strong>Vous venez à l’atelier</strong>Apportez votre vêtement : l’équipe de couture vous accueille.</li>
     </ol>
     <p style="margin-top:1.5rem"><a class="btn dark" href="atelier-tarifs.html">Voir les tarifs</a></p>
   </div>
 </div></section>
-<section class="sec alt"><div class="wrap" data-speed="-.035"><h2>Questions fréquentes</h2><p class="note">Réponses à adapter au fonctionnement réel de l’atelier.</p>
+<section class="sec alt"><div class="wrap" data-speed="-.035"><h2>Un atelier textile pour tous</h2>
+  <p class="intro">Labellisé Bonus réparation (Refashion), l’atelier dispose d’un plateau technique de plusieurs machines industrielles.</p>
+  <div class="grid3">
+    <article class="tile" style="--c:var(--brick)"><img src="img/picto-reparer.png" width="230" height="300" alt=""><h3>Particuliers</h3><p>Réparations, retouches et confection sur mesure.</p></article>
+    <article class="tile" style="--c:var(--cobalt)"><img src="img/picto-creer.png" width="204" height="300" alt=""><h3>Entreprises</h3><p>Bureau d’étude, prototypage et confection en petites séries.</p></article>
+    <article class="tile" style="--c:var(--mustard)"><img src="img/picto-faire-durer.png" width="204" height="300" alt=""><h3>Couturier·es pro</h3><p>Un lieu ressource : sous-location de machines et développement de prestations.</p></article>
+  </div>
+</div></section>
+<section class="sec"><div class="wrap" data-speed="-.035"><h2>Questions fréquentes</h2>
   <details><summary>Que dois-je apporter ?</summary><p>Le vêtement ou le textile à reprendre, propre, et si vous les avez : les boutons, le tissu ou la fermeture de rechange.</p></details>
-  <details><summary>Puis-je coudre moi-même ?</summary><p>Oui : les machines à coudre sont partagées. Venez avec votre projet et travaillez sur place, avec les conseils de l’équipe.</p></details>
+  <details><summary>Je suis couturier·e professionnel·le : puis-je louer une machine ?</summary><p>Oui : La Traction propose la sous-location de ses machines industrielles aux couturier·es professionnel·les. <a href="contact.html">Contactez-nous</a> pour connaître les conditions.</p></details>
   <details><summary>Et si le vêtement n’est pas réparable ?</summary><p>Nous vous l’expliquons et cherchons une autre solution : transformation, réutilisation du tissu pour une création ou recyclage textile.</p></details>
 </div></section>
 </main>
 
-<!-- Financeurs : un <li> par logo. Déposer les logos (PNG ou SVG à fond transparent) dans img/partenaires/ -->
-<section class="partners" aria-label="Nos financeurs">
-  <div class="wrap">
-    <ul class="plist">
-      <li><img src="img/partenaires/mel.png" alt="Métropole Européenne de Lille" width="324" height="400" data-logo></li>
-    </ul>
-  </div>
-</section>
-
 <footer>
-  <svg class="ft-waves" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 200V96C140 62 300 88 430 142S580 190 620 200Z" fill="#2D3BE3"/>
-    <path d="M560 200C690 96 850 74 1010 104S1320 120 1440 56V200Z" fill="#E5A93B"/>
-  </svg>
   <div class="ft">
     <div class="cols">
       <div class="brand">
@@ -111,6 +108,9 @@
       </div>
       <div><h3>Explorer</h3><ul>
         <li><a href="boutique.html">La boutique</a></li>
+        <li><a href="boutique-partenaires.html">Nos partenaires</a></li>
+        <li><a href="boutique-acces.html">S’y rendre</a></li>
+        <li><a href="louer-un-espace.html">Louer un espace</a></li>
         <li><a href="atelier-rdv.html">Atelier : RDV</a></li>
         <li><a href="atelier-tarifs.html">Atelier : tarifs</a></li>
         <li><a href="bonus-reparation.html">Bonus réparation</a></li></ul></div>
@@ -125,11 +125,11 @@
           <li><a href="https://www.linkedin.com/company/coop%C3%A9rative-la-traction/" target="_blank" rel="noopener" aria-label="LinkedIn de La Traction (nouvel onglet)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16.5M8 7.6v.01M11.5 16.5v-6M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6v3.5"/></svg></a></li>
         </ul></div>
     </div>
+    <div class="credits">Photos : La Traction · Site web créé par <a href="https://www.belletramestudio.com" target="_blank" rel="noopener">Belle trame Studio</a> · Hébergement éthique : <a href="https://www.infomaniak.com/fr" target="_blank" rel="noopener">Infomaniak</a></div>
     <div class="legal">© 2026 La Traction, coopérative à Lille · <a href="mentions-legales.html">Mentions légales</a></div>
   </div>
 </footer>
 
-<script src="js/main.js?v=20261123e"></script>
-<script src="js/forms.js?v=20261123e"></script>
+<script src="js/main.js?v=20261202f"></script>
 </body>
 </html>

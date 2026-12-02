@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
 <script>document.documentElement.className+=" js"</script>
-<link rel="stylesheet" href="css/style.css?v=20261123e">
+<link rel="stylesheet" href="css/style.css?v=20261202f">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -26,11 +26,19 @@
     <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span></button>
     <nav class="nav" id="nav" aria-label="Navigation principale">
       <ul>
-        <li><a href="boutique.html">La boutique</a></li>
+        <li class="has-sub">
+          <button class="sb" type="button" aria-expanded="false" aria-controls="sub-boutique">La boutique <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub" id="sub-boutique">
+            <li><a href="boutique.html">Présentation</a></li>
+            <li><a href="boutique-partenaires.html">Nos partenaires</a></li>
+            <li><a href="boutique-acces.html">S’y rendre</a></li>
+            <li><a href="louer-un-espace.html">Louer un espace</a></li>
+          </ul>
+        </li>
         <li class="has-sub">
           <button class="sb" type="button" aria-expanded="false" aria-controls="sub-atelier">L’atelier <span class="chev" aria-hidden="true">▾</span></button>
           <ul class="sub" id="sub-atelier">
-            <li><a href="atelier-rdv.html">RDV</a></li>
+            <li><a href="atelier-rdv.html">Prendre RDV</a></li>
             <li><a href="atelier-tarifs.html">Tarifs</a></li>
             <li><a href="bonus-reparation.html">Bonus réparation</a></li>
           </ul>
@@ -55,21 +63,20 @@
 
 <main id="contenu">
 <section class="phero mustard" aria-labelledby="t-page">
-  <div class="wrap" data-speed=".06"><h1 id="t-page">Rejoindre le collectif</h1><p>Adhérent, bénévole ou artisan : La Traction se construit avec vous.</p></div>
+  <div class="wrap" data-speed=".06"><h1 id="t-page">Rejoindre le collectif</h1><p>Créateur ou futur sociétaire : La Traction se construit avec vous.</p></div>
   <img class="phero-picto" src="img/logo-aimant.png" width="240" height="474" alt=""><svg class="phero-wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60C180 10 340 20 520 56S900 100 1100 60 1330 10 1440 40V100H0Z" fill="#FBF6EE"/></svg>
 </section>
 <section class="sec"><div class="wrap" data-speed=".035">
-  <h2>Trois façons de s’engager</h2>
-  <div class="grid3">
-    <article class="tile" style="--c:var(--brick)"><img src="img/logo-aimant.png" width="240" height="474" alt=""><h3>Devenir membre</h3><p>Adhérez à la coopérative, participez aux décisions et profitez de l’atelier.</p></article>
-    <article class="tile" style="--c:var(--cobalt)"><img src="img/picto-reparer.png" width="230" height="300" alt=""><h3>Devenir bénévole</h3><p>Accueil, animation d’ateliers, tenue de la boutique : donnez un peu de temps.</p></article>
-    <article class="tile" style="--c:var(--mustard)"><img src="img/picto-creer.png" width="204" height="300" alt=""><h3>Exposer en boutique</h3><p>Artisans et créateurs : proposez vos pièces sur les étagères partagées.</p></article>
+  <h2>Deux façons de s’engager</h2>
+  <div class="grid2 join">
+    <article class="tile" style="--c:var(--brick)"><img src="img/picto-creer.png" width="204" height="300" alt=""><h3>Intégrer la boutique</h3><p>Artisans et créateurs : proposez vos pièces sur les étagères partagées de la boutique et rejoignez nos partenaires.</p><p class="tile-cta"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdTI6z72TlxASWIH9_b83aZGJupVBY6TrUOC1RMQFoSnDiTBg/viewform" target="_blank" rel="noopener">Candidater</a></p></article>
+    <article class="tile" style="--c:var(--cobalt)"><img src="img/logo-aimant.png" width="240" height="474" alt=""><h3>Devenir sociétaire</h3><p>Rejoignez les vingt sociétaires de la SCIC : prenez part au capital, participez aux décisions en assemblée et faites vivre le projet, une personne, une voix.</p><p class="tile-cta"><a class="btn" href="#demande">Nous écrire</a></p></article>
   </div>
 </div></section>
-<section class="sec alt"><div class="wrap grid2" data-speed="-.035">
-  <div><h2>Dites-nous qui vous êtes</h2><p class="intro">Quelques lignes suffisent. Nous revenons vers vous pour organiser une première rencontre à l’atelier.</p><p><a class="btn dark" href="atelier-tarifs.html">Voir l’adhésion</a></p></div>
-  <div class="panel"><h3>Votre demande</h3><form class="form" id="f-join" data-mail="coop.latraction@gmail.com" data-subject="Je souhaite rejoindre La Traction" data-sent="s-join" novalidate>
-  <div class="field"><label for="role">Je souhaite</label><select id="role" name="role" required><option value="">Choisir…</option><option>Devenir membre</option><option>Devenir bénévole</option><option>Exposer à la boutique</option><option>En savoir plus</option></select><span class="err">Choisissez une option.</span></div>
+<section class="sec alt" id="demande"><div class="wrap grid2" data-speed="-.035">
+  <div><h2>Devenir sociétaire</h2><p class="intro">Quelques lignes suffisent. Nous revenons vers vous pour vous présenter le fonctionnement de la coopérative et les modalités pour devenir sociétaire.</p><p class="intro">Vous êtes créateur ? Utilisez plutôt le <a href="https://docs.google.com/forms/d/e/1FAIpQLSdTI6z72TlxASWIH9_b83aZGJupVBY6TrUOC1RMQFoSnDiTBg/viewform" target="_blank" rel="noopener">formulaire pour intégrer la boutique</a>.</p></div>
+  <div class="panel"><h3>Votre demande</h3><form class="form" id="f-join" data-mail="coop.latraction@gmail.com" data-subject="Je souhaite devenir sociétaire de La Traction" data-sent="s-join" novalidate>
+  <div class="field"><label for="role">Je souhaite</label><select id="role" name="role" required><option value="">Choisir…</option><option>Devenir sociétaire</option><option>En savoir plus sur la coopérative</option></select><span class="err">Choisissez une option.</span></div>
   <div class="row2"><div class="field"><label for="nom">Nom</label><input id="nom" name="nom" type="text" required ><span class="err">Ce champ est obligatoire.</span></div><div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" required ><span class="err">Saisissez une adresse e-mail valide.</span></div></div>
   <div class="field"><label for="message">Un mot sur vous et vos envies (facultatif)</label><textarea id="message" name="message"></textarea><span class="err">Ce champ est obligatoire.</span></div>
   <p class="rgpd">Vos informations servent uniquement à vous répondre. <a href="mentions-legales.html#donnees">En savoir plus sur vos données</a>.</p>
@@ -78,20 +85,7 @@
 </div></section>
 </main>
 
-<!-- Financeurs : un <li> par logo. Déposer les logos (PNG ou SVG à fond transparent) dans img/partenaires/ -->
-<section class="partners" aria-label="Nos financeurs">
-  <div class="wrap">
-    <ul class="plist">
-      <li><img src="img/partenaires/mel.png" alt="Métropole Européenne de Lille" width="324" height="400" data-logo></li>
-    </ul>
-  </div>
-</section>
-
 <footer>
-  <svg class="ft-waves" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 200V96C140 62 300 88 430 142S580 190 620 200Z" fill="#2D3BE3"/>
-    <path d="M560 200C690 96 850 74 1010 104S1320 120 1440 56V200Z" fill="#E5A93B"/>
-  </svg>
   <div class="ft">
     <div class="cols">
       <div class="brand">
@@ -100,6 +94,9 @@
       </div>
       <div><h3>Explorer</h3><ul>
         <li><a href="boutique.html">La boutique</a></li>
+        <li><a href="boutique-partenaires.html">Nos partenaires</a></li>
+        <li><a href="boutique-acces.html">S’y rendre</a></li>
+        <li><a href="louer-un-espace.html">Louer un espace</a></li>
         <li><a href="atelier-rdv.html">Atelier : RDV</a></li>
         <li><a href="atelier-tarifs.html">Atelier : tarifs</a></li>
         <li><a href="bonus-reparation.html">Bonus réparation</a></li></ul></div>
@@ -114,11 +111,12 @@
           <li><a href="https://www.linkedin.com/company/coop%C3%A9rative-la-traction/" target="_blank" rel="noopener" aria-label="LinkedIn de La Traction (nouvel onglet)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16.5M8 7.6v.01M11.5 16.5v-6M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6v3.5"/></svg></a></li>
         </ul></div>
     </div>
+    <div class="credits">Photos : La Traction · Site web créé par <a href="https://www.belletramestudio.com" target="_blank" rel="noopener">Belle trame Studio</a> · Hébergement éthique : <a href="https://www.infomaniak.com/fr" target="_blank" rel="noopener">Infomaniak</a></div>
     <div class="legal">© 2026 La Traction, coopérative à Lille · <a href="mentions-legales.html">Mentions légales</a></div>
   </div>
 </footer>
 
-<script src="js/main.js?v=20261123e"></script>
-<script src="js/forms.js?v=20261123e"></script>
+<script src="js/main.js?v=20261202f"></script>
+<script src="js/forms.js?v=20261202f"></script>
 </body>
 </html>

@@ -74,7 +74,7 @@ a{color:inherit}
   .nav>ul>li{width:100%}
   .nav>ul>li>a,.nav .sb{display:block;width:100%;text-align:left;padding:.8rem 0;font-size:1.5rem}
   .sub{border:0;box-shadow:none;border-radius:0;background:none;padding:0 0 0 1rem;max-height:0;overflow:hidden;transition:max-height .3s ease}
-  .has-sub.open .sub{max-height:220px}
+  .has-sub.open .sub{max-height:280px}
   .has-sub.open .chev{transform:rotate(180deg)}
   .sub a{font-size:1.3rem}
   .nav .cta{margin-top:1rem}
@@ -379,3 +379,117 @@ details p{margin:.6rem 0 0}
 .dl dd,.ft address{overflow-wrap:anywhere}
 .field select{max-width:100%;min-width:0}
 @media (max-width:600px){.dl{grid-template-columns:1fr;gap:.1rem}.dl dd{margin-bottom:.7rem}}
+
+/* ---------- Grilles de tarifs ---------- */
+.thead{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;margin-bottom:1.6rem}
+.thead .intro{margin-bottom:0}
+.tgrid{columns:2;column-gap:1.4rem}
+.tgrid>.tcard{break-inside:avoid;margin:0 0 1.4rem;display:block}
+.tcard{background:var(--cream);border:3px solid var(--c,var(--ink));border-radius:22px;padding:1.3rem 1.5rem}
+.tcard h3{font-size:1.7rem;margin-bottom:.6rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.tcard h3 img{height:34px;width:auto;flex:0 0 auto}
+.tlist{list-style:none;margin:0;padding:0}
+.tlist li{display:flex;align-items:baseline;gap:1rem;padding:.6rem 0;border-bottom:1.5px dashed rgba(26,26,26,.25)}
+.tlist li:last-child{border-bottom:0}
+.tlist .n{flex:1;min-width:0}
+.tlist .p{font-weight:700;text-align:right;white-space:nowrap}
+.tlist .b{display:inline-block;margin-left:.5rem;background:var(--ink);color:#fff;border-radius:999px;padding:.12rem .55rem;font-size:.85rem}
+.sm{display:block;font-size:.85rem;font-weight:400;opacity:.75;text-transform:none;font-family:var(--f-body)}
+.tnote{margin:0;font-size:.95rem;max-width:70ch}
+.bonus-badge{display:inline-block;flex:0 0 auto;border-radius:10px;transition:transform .2s}
+.bonus-badge img{height:clamp(64px,8vw,92px);width:auto}
+.bonus-badge:hover{transform:rotate(-3deg) scale(1.04)}
+.label-box{display:flex;align-items:center;gap:1.2rem;background:#fff;border:2px solid var(--ink);border-radius:18px;padding:1rem 1.2rem;margin:0 0 1rem}
+.label-box p{margin:0}
+.label-box a:not(.bonus-badge){color:var(--cobalt);font-weight:700}
+.tscroll{overflow-x:auto;border-radius:18px}
+.btable th[scope=row]{font:700 1rem/1.35 var(--f-body);text-transform:none;background:none}
+.btable td{white-space:nowrap}
+.btable .old{color:#5d5d5d;text-decoration:line-through;text-decoration-thickness:1.5px}
+.btable .bon{font-weight:700}
+.btable .pay{background:rgba(244,165,154,.45);font-weight:800;font-size:1.1rem}
+.btable thead th{font-size:1.2rem;vertical-align:bottom}
+@media (max-width:760px){.tgrid{columns:1}.thead{flex-direction:column;align-items:flex-start}
+  .tlist li{display:block}.tlist .p{display:block;text-align:left;white-space:normal;margin-top:.2rem}
+  .label-box{flex-direction:column;align-items:flex-start}}
+@media (max-width:520px){.btable th,.btable td{padding:.6rem .55rem;font-size:.92rem}.btable thead th{font-size:1rem}.btable .pay{font-size:1rem}}
+
+/* ---------- Bandeau partenaires (accueil) ---------- */
+.plist li:has(.bandeau){width:100%}
+.plist .bandeau{height:auto;width:480px;max-width:100%}
+
+/* ---------- Créateurs partenaires ---------- */
+.makers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.maker{background:var(--cream);border:3px solid var(--c);border-radius:22px;padding:1rem 1rem 1.4rem;display:flex;flex-direction:column}
+.maker-ph{aspect-ratio:4/3;border-radius:14px;background:#fff;border:2px dashed rgba(26,26,26,.3);display:grid;place-items:center;margin-bottom:1rem;overflow:hidden}
+.maker-ph img{height:46%;width:auto;opacity:.5}
+.maker .tag{font:700 .82rem/1 var(--f-geo);text-transform:uppercase;letter-spacing:.04em;color:var(--cobalt);margin:0 0 .5rem}
+.maker h3{font-size:1.7rem;margin-bottom:.4rem}
+.maker p{margin:0}
+.maker .maker-link{margin-top:auto;padding-top:.8rem}
+.maker .maker-link a{color:var(--cobalt);font-weight:700}
+@media (max-width:900px){.makers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.makers{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- Carte haute (S'y rendre) ---------- */
+.gmap-tall{aspect-ratio:auto;min-height:440px;height:100%}
+@media (max-width:860px){.gmap-tall{min-height:380px}}
+
+/* ---------- Crédits (pied de page) ---------- */
+.credits{border-top:1px solid rgba(251,246,238,.25);padding:1rem 1.5rem 0;text-align:center;font-size:.88rem;color:rgba(251,246,238,.85)}
+.credits a{color:var(--mustard)}
+.credits+.legal{border-top:0;padding-top:.5rem}
+
+/* ---------- Réservation en ligne / blocs rejoindre ---------- */
+.book{text-align:center;display:flex;flex-direction:column;align-items:center;gap:.4rem}
+.book>img{height:90px;width:auto;margin-bottom:.4rem}
+.book p{margin:0;max-width:36ch}
+.book .btn{margin:.8rem 0 .4rem}
+.book-note{font-size:.88rem;opacity:.85}
+.book-note a{color:var(--cobalt);font-weight:700}
+.join .tile{display:flex;flex-direction:column}
+.tile-cta{margin-top:auto!important;padding-top:1.2rem}
+.legal-page ul{max-width:70ch;padding-left:1.2rem}
+.join .tile>img{align-self:flex-start;height:84px;width:auto}
+
+/* ---------- Vraies photos ---------- */
+.gallery.real{grid-template-columns:587fr 644fr 210fr;grid-template-rows:auto;height:auto}
+.gallery.real figure{aspect-ratio:auto;height:clamp(200px,22vw,325px)}
+@media (max-width:720px){.gallery.real{grid-template-columns:1fr 1fr}.gallery.real figure{height:auto;aspect-ratio:4/3}.gallery.real figure:first-child{grid-column:span 2;aspect-ratio:16/9}}
+.facade{margin:0 0 1.4rem;max-width:340px}
+.facade img{width:100%;height:auto;border-radius:18px;border:3px solid var(--ink)}
+.facade figcaption{font-size:.88rem;margin-top:.4rem;opacity:.8}
+.lead-photo{align-items:center;margin-bottom:2rem}
+.lead-photo figure{margin:0;border-radius:22px;border:3px solid var(--ink);max-width:520px;justify-self:end}
+.lead-photo img{width:100%;height:auto;display:block}
+
+.facade-lg{max-width:none;margin:0}
+.facade-lg img{width:100%}
+.team ul{padding-left:1.1rem;margin:.4rem 0 0}.team li{margin:.3rem 0}.tile ul{padding-left:1.1rem;margin:.4rem 0 0}.tile li{margin:.35rem 0}
+
+/* ---------- Équipe, gouvernance, sociétaires ---------- */
+.team-groups{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1.4rem;margin-top:1.6rem}
+.tgroup{background:var(--cream);border:3px solid var(--c);border-radius:22px;padding:1.4rem 1.2rem}
+.tgroup h3{font-size:1.7rem;margin-bottom:1rem}
+.tgroup .plus{margin:1rem 0 0;font-weight:700;font-size:.92rem}
+.people{display:flex;flex-wrap:wrap;gap:1.4rem 1.2rem;justify-content:center}
+.person{margin:0;width:150px;text-align:center}
+.person img{width:130px;height:130px;margin:0 auto .7rem;border-radius:50%;border:3px solid var(--ink);background:#fff;object-fit:cover}
+.person.is-logo img{object-fit:contain;padding:14px}
+.person figcaption strong{display:block;font-size:1rem;line-height:1.25}
+.person figcaption span{display:block;font-size:.86rem;line-height:1.35;opacity:.85;margin-top:.2rem}
+.people.ca{margin-top:1.6rem;justify-content:flex-start}
+.people.ca .person{width:130px}.people.ca .person img{width:112px;height:112px}
+.soc-band{margin:1.6rem 0 0;background:#fff;border:3px solid var(--ink);border-radius:22px;padding:clamp(1rem,3vw,2rem)}
+.soc-band img{width:100%;height:auto}
+.soc-more{margin:1rem 0 0;font-style:italic}
+@media (max-width:900px){.team-groups{grid-template-columns:1fr 1fr}.team-groups .tgroup:first-child{grid-column:span 2}}
+@media (max-width:560px){.team-groups{grid-template-columns:1fr}.team-groups .tgroup:first-child{grid-column:auto}.people.ca{justify-content:center}.person,.people.ca .person{width:130px}}
+.c-brick{--c:var(--brick)}.c-cobalt{--c:var(--cobalt)}.c-mustard{--c:var(--mustard)}.c-ink{--c:var(--ink)}
+.tgroup .plus{text-align:center}
+.toc{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:1rem 1.4rem;margin:0 0 1rem;max-width:70ch}
+.toc ol{margin:0;column-fill:balance;padding-left:1.3rem;columns:2;column-gap:2rem}
+.toc li{margin:0 0 .5rem;break-inside:avoid}.toc a{color:var(--cobalt)}
+.legal-page h3{font-size:1.4rem;margin:1.4rem 0 .5rem}
+@media (max-width:600px){.toc ol{columns:1}}
+.legal-page h2[id]{scroll-margin-top:110px}

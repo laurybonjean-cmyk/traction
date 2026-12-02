@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>La Traction – Un lieu pour créer, réparer, faire durer à Lille</title>
-<meta name="description" content="La Traction, coopérative lilloise : atelier de couture et de réparation textile, cours de couture et boutique de créateurs et d’artisans locaux.">
+<meta name="description" content="La Traction, coopérative lilloise à Fives : atelier textile labellisé Bonus réparation (réparations, retouches, confection) et boutique partagée d’une quarantaine d’artisans locaux.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
 <script>document.documentElement.className+=" js"</script>
-<link rel="stylesheet" href="css/style.css?v=20261123e">
+<link rel="stylesheet" href="css/style.css?v=20261202f">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -26,11 +26,19 @@
     <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span></button>
     <nav class="nav" id="nav" aria-label="Navigation principale">
       <ul>
-        <li><a href="boutique.html">La boutique</a></li>
+        <li class="has-sub">
+          <button class="sb" type="button" aria-expanded="false" aria-controls="sub-boutique">La boutique <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub" id="sub-boutique">
+            <li><a href="boutique.html">Présentation</a></li>
+            <li><a href="boutique-partenaires.html">Nos partenaires</a></li>
+            <li><a href="boutique-acces.html">S’y rendre</a></li>
+            <li><a href="louer-un-espace.html">Louer un espace</a></li>
+          </ul>
+        </li>
         <li class="has-sub">
           <button class="sb" type="button" aria-expanded="false" aria-controls="sub-atelier">L’atelier <span class="chev" aria-hidden="true">▾</span></button>
           <ul class="sub" id="sub-atelier">
-            <li><a href="atelier-rdv.html">RDV</a></li>
+            <li><a href="atelier-rdv.html">Prendre RDV</a></li>
             <li><a href="atelier-tarifs.html">Tarifs</a></li>
             <li><a href="bonus-reparation.html">Bonus réparation</a></li>
           </ul>
@@ -58,17 +66,21 @@
   <section class="slider" id="slider" aria-roledescription="carrousel" aria-labelledby="t-hero">
     <h1 id="t-hero" class="sr">La Traction, coopérative lilloise : atelier de couture et boutique de créateurs</h1>
     <div class="slides" id="slides" aria-live="off">
-      <div class="slide on" role="group" aria-roledescription="diapositive" aria-label="1 sur 3" style="--g:linear-gradient(135deg,#2D3BE3,#1d2690)">
-        <div class="sl-bg"><img src="img/photo-collectif.jpg" alt="Trois membres de l’équipe de La Traction, souriants, dans l’atelier" width="1920" height="1280" style="object-position:50% 48%" fetchpriority="high"></div>
-        <div class="cap"><h2>Un lieu pour créer,<br>réparer, faire durer</h2><p>Une coopérative lilloise qui réunit un atelier de couture et une boutique de créateurs locaux.</p><a class="btn" href="cooperative.html">Qui sommes-nous ?</a></div>
-      </div>
-      <div class="slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 3" style="--g:linear-gradient(135deg,#C94A38,#EE7A3C)">
-        <div class="sl-bg"><img src="img/photo-couture.jpg" alt="Mains qui découpent un tissu avec de grands ciseaux dorés" width="1920" height="1280" style="object-position:50% 40%"></div>
-        <div class="cap"><h2>L’atelier couture</h2><p>Retouches, réparations textile et machines à coudre partagées pour donner une seconde vie à vos vêtements.</p><a class="btn" href="atelier-rdv.html">Prendre rendez-vous</a></div>
-      </div>
-      <div class="slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 3" style="--g:linear-gradient(135deg,#E5A93B,#C94A38)">
-        <div class="sl-bg"><img src="img/photo-boutique.jpg" alt="Une céramiste façonne une pièce devant des étagères de créations" width="1920" height="1280" style="object-position:70% 35%"></div>
+      <div class="slide on" role="group" aria-roledescription="diapositive" aria-label="1 sur 4" style="--g:linear-gradient(135deg,#E5A93B,#C94A38)">
+        <div class="sl-bg"><img src="img/photo-boutique.jpg" alt="La boutique partagée de La Traction : étagères en bois, céramiques, vannerie et vêtements de créateurs locaux" width="1920" height="1440" style="object-position:50% 55%" fetchpriority="high"></div>
         <div class="cap"><h2>La boutique des créateurs</h2><p>Des pièces uniques fabriquées par des artisans et créateurs de la région lilloise.</p><a class="btn" href="boutique.html">Visiter la boutique</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 4" style="--g:linear-gradient(135deg,#C94A38,#EE7A3C)">
+        <div class="sl-bg"><img src="img/reel-atelier-couture.jpg" alt="Une couturière de La Traction répare une veste sur une machine à coudre" width="1530" height="1020" style="object-position:50% 15%"></div>
+        <div class="cap"><h2>L’atelier couture</h2><p>Réparations, retouches et confection sur mesure, labellisé Bonus réparation.</p><a class="btn" href="https://cal.com/cooperativelatraction" target="_blank" rel="noopener">Prendre rendez-vous</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 4" style="--g:linear-gradient(135deg,#2D3BE3,#B8D0EB)">
+        <div class="sl-bg"><img src="img/reel-atelier-reliure.jpg" alt="Une artisane présente la restauration de livres anciens lors d’un atelier" width="1530" height="1020" style="object-position:40% 35%"></div>
+        <div class="cap"><h2>Les actualités</h2><p>Ateliers, cafés couture, nouveaux créateurs en boutique : ce qui se passe à La Traction.</p><a class="btn" href="actualites.html">Voir les actualités</a></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="diapositive" aria-label="4 sur 4" style="--g:linear-gradient(135deg,#2D3BE3,#1d2690)">
+        <div class="sl-bg"><img src="img/photo-lieu-creer.jpg" alt="Une artisane travaille une pièce de bois à l’établi" width="573" height="430" style="object-position:50% 40%"></div>
+        <div class="cap"><h2>Un lieu pour créer,<br>réparer, faire durer</h2><p>Une coopérative lilloise qui réunit un atelier textile et une boutique partagée de créateurs locaux.</p><a class="btn" href="cooperative.html">Qui sommes-nous ?</a></div>
       </div>
     </div>
     <div class="sl-ctrl">
@@ -78,6 +90,7 @@
         <button type="button" class="dot" aria-label="Afficher la diapositive 1" aria-current="true"></button>
         <button type="button" class="dot" aria-label="Afficher la diapositive 2"></button>
         <button type="button" class="dot" aria-label="Afficher la diapositive 3"></button>
+        <button type="button" class="dot" aria-label="Afficher la diapositive 4"></button>
       </div>
       <button type="button" class="sl-btn" id="sl-next" aria-label="Diapositive suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
     </div>
@@ -90,18 +103,18 @@
   <!-- L'art du lieu -->
   <section class="lieu" aria-labelledby="t-lieu">
     <div class="wrap grid">
-      <div class="photo sq kb"><div class="plx" data-speed=".1" data-zoom=".1"><img src="img/photo-couture-carre.jpg" alt="Mains qui découpent un tissu avec de grands ciseaux dorés" width="900" height="900" loading="lazy"></div></div>
+      <div class="photo sq kb"><div class="plx" data-speed=".1" data-zoom=".1"><img src="img/photo-fete-reparation.jpg" alt="Prise de parole lors de la Fête de la réparation à La Traction, devant un public assis" width="360" height="360" loading="lazy"></div></div>
       <div class="txt" data-speed="-.07">
-        <h2 id="t-lieu">L’art du lieu : coudre, réparer, partager</h2>
-        <p class="lead">Un lieu unique à Lille pour réparer ses vêtements, apprendre à coudre et soutenir la création locale.</p>
-        <p class="t">La Traction est une coopérative de l’économie sociale et solidaire. Elle réunit un atelier de couture et de réparation textile, et une boutique où exposent des créateurs et des artisans de la région.</p>
+        <h2 id="t-lieu">L’art du lieu : créer, réparer, partager</h2>
+        <p class="lead">Un lieu unique à Fives, à Lille, pour faire réparer ses vêtements, découvrir les savoir-faire artisanaux et soutenir la fabrication locale.</p>
+        <p class="t">Née en 2023, La Traction est une coopérative de l’économie sociale et solidaire. Elle réunit un atelier textile de réparation, de retouches et de confection, et une boutique partagée où une quarantaine d’artisans et de structures de l’ESS vendent leurs créations.</p>
       </div>
     </div>
   </section>
 
   <!-- Ateliers et événements -->
   <section class="events" aria-labelledby="t-events">
-    <div class="bg kb"><div class="plx" data-speed=".1" data-zoom=".08"><img src="img/evenement.jpg" alt="" width="1920" height="1280" loading="lazy" data-fallback></div></div>
+    <div class="bg kb"><div class="plx" data-speed=".1" data-zoom=".08"><img src="img/photo-ateliers.jpg" alt="" width="1530" height="1020" loading="lazy"></div></div>
     <svg class="ribbons" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMid slice" fill="none" stroke-width="22" stroke-linecap="round" aria-hidden="true">
       <!-- Deux fils qui se croisent et se rejoignent de part et d'autre de l'encadré -->
       <path class="rb-o" d="M-30 150C60 140 120 250 200 300S460 430 720 410 1060 250 1240 300 1390 420 1470 410" stroke="#EE7A3C"/>
@@ -109,7 +122,7 @@
     </svg>
     <div class="box" data-speed="-.07">
       <h2 id="t-events">Ateliers et événements fédérateurs</h2>
-      <p>De l’ourlet à la reprise invisible, jusqu’à la création de vêtements dans des tissus de récupération, nos ateliers de couture s’adressent à tous les niveaux. Marchés de créateurs et cafés couture rassemblent aussi notre communauté.</p>
+      <p>Aquarelle, reliure, couture, menuiserie… La Traction est aussi un espace d’animation : nos ateliers font découvrir la pratique artisanale et sensibilisent aux transitions. Marchés de créateurs et Fête de la réparation rassemblent notre communauté.</p>
     </div>
   </section>
 
@@ -117,9 +130,9 @@
   <div class="band"><h2>Nos missions</h2></div>
   <section class="missions" aria-label="Nos missions">
     <div class="wrap cards" data-speed=".04">
-      <article class="card" style="--c:var(--brick)"><img src="img/picto-reparer.png" width="230" height="300" alt="" loading="lazy"><h3>L’atelier couture</h3><p>Retouches, réparations textile et machines à coudre partagées pour faire durer vos vêtements.</p></article>
-      <article class="card" style="--c:var(--cobalt)"><img src="img/picto-creer.png" width="204" height="300" alt="" loading="lazy"><h3>Les cours de couture</h3><p>Apprenez à réparer, retoucher et créer vos vêtements, du premier point à la pièce finie.</p></article>
-      <article class="card" style="--c:var(--mustard)"><img src="img/picto-faire-durer.png" width="204" height="300" alt="" loading="lazy"><h3>La boutique des créateurs</h3><p>Des pièces uniques fabriquées par des artisans et des créateurs de la région lilloise.</p></article>
+      <article class="card" style="--c:var(--brick)"><img src="img/picto-reparer.png" width="230" height="300" alt="" loading="lazy"><h3>L’atelier textile</h3><p>Réparations, retouches et confection sur mesure, pour les particuliers comme pour les entreprises.</p></article>
+      <article class="card" style="--c:var(--cobalt)"><img src="img/picto-creer.png" width="204" height="300" alt="" loading="lazy"><h3>Les ateliers créatifs</h3><p>Découvrir les gestes artisanaux d’hier et de demain, et se sensibiliser aux transitions.</p></article>
+      <article class="card" style="--c:var(--mustard)"><img src="img/picto-faire-durer.png" width="204" height="300" alt="" loading="lazy"><h3>La boutique partagée</h3><p>Une quarantaine d’artisans locaux : vêtements, accessoires et métiers d’art écoresponsables.</p></article>
     </div>
   </section>
 
@@ -130,11 +143,11 @@
       <div class="car">
         <button class="arr l" id="prev" type="button" aria-label="Actualités précédentes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4L7 12l8 8"/></svg></button>
         <div class="track" id="track" tabindex="0" aria-label="Carrousel d’actualités">
-          <a class="item" href="actualites.html#actu-1"><div class="ph kb" style="--g:linear-gradient(135deg,#B8D0EB,#E5A93B)"><img src="img/actu-1.jpg" alt="" loading="lazy" data-fallback></div><span class="cap-t">Atelier « réparer son jean »</span></a>
-          <a class="item" href="actualites.html#actu-2"><div class="ph kb" style="--g:linear-gradient(135deg,#F4A59A,#2D3BE3)"><img src="img/actu-2.jpg" alt="" loading="lazy" data-fallback></div><span class="cap-t">Portes ouvertes 2026</span></a>
-          <a class="item" href="actualites.html#actu-3"><div class="ph kb" style="--g:linear-gradient(135deg,#E5A93B,#C94A38)"><img src="img/actu-3.jpg" alt="" loading="lazy" data-fallback></div><span class="cap-t">Nouveaux créateurs en boutique</span></a>
-          <a class="item" href="actualites.html#actu-4"><div class="ph kb" style="--g:linear-gradient(135deg,#2D3BE3,#B8D0EB)"><img src="img/actu-4.jpg" alt="" loading="lazy" data-fallback></div><span class="cap-t">Café couture du premier samedi</span></a>
-          <a class="item" href="actualites.html#actu-5"><div class="ph kb" style="--g:linear-gradient(135deg,#C94A38,#F4A59A)"><img src="img/actu-5.jpg" alt="" loading="lazy" data-fallback></div><span class="cap-t">Rencontre des membres de la coopérative</span></a>
+          <a class="item" href="actualites.html#actu-1"><div class="ph kb" style="--g:linear-gradient(135deg,#B8D0EB,#E5A93B)"><img src="img/actu-1.jpg" alt="" loading="lazy"></div><span class="cap-t">Atelier « réparer son jean »</span></a>
+          <a class="item" href="actualites.html#actu-2"><div class="ph kb" style="--g:linear-gradient(135deg,#F4A59A,#2D3BE3)"><img src="img/actu-2.jpg" alt="" loading="lazy"></div><span class="cap-t">Portes ouvertes 2026</span></a>
+          <a class="item" href="actualites.html#actu-3"><div class="ph kb" style="--g:linear-gradient(135deg,#E5A93B,#C94A38)"><img src="img/actu-3.jpg" alt="" loading="lazy"></div><span class="cap-t">Nouveaux créateurs en boutique</span></a>
+          <a class="item" href="actualites.html#actu-4"><div class="ph kb" style="--g:linear-gradient(135deg,#2D3BE3,#B8D0EB)"><img src="img/actu-4.jpg" alt="" loading="lazy"></div><span class="cap-t">Café couture du premier samedi</span></a>
+          <a class="item" href="actualites.html#actu-5"><div class="ph kb" style="--g:linear-gradient(135deg,#C94A38,#F4A59A)"><img src="img/actu-5.jpg" alt="" loading="lazy"></div><span class="cap-t">Rencontre des membres de la coopérative</span></a>
         </div>
         <button class="arr r" id="next" type="button" aria-label="Actualités suivantes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
       </div>
@@ -147,7 +160,7 @@
 <section class="partners" aria-label="Nos financeurs">
   <div class="wrap">
     <ul class="plist">
-      <li><img src="img/partenaires/mel.png" alt="Métropole Européenne de Lille" width="324" height="400" data-logo></li>
+      <li><img class="bandeau" src="img/partenaires/bandeau-partenaires.png" width="343" height="51" alt="Notre coopérative est soutenue par la Région Hauts-de-France, la Métropole Européenne de Lille, la Ville de Lille et les Cigales Hauts-de-France"></li>
     </ul>
   </div>
 </section>
@@ -165,6 +178,9 @@
       </div>
       <div><h3>Explorer</h3><ul>
         <li><a href="boutique.html">La boutique</a></li>
+        <li><a href="boutique-partenaires.html">Nos partenaires</a></li>
+        <li><a href="boutique-acces.html">S’y rendre</a></li>
+        <li><a href="louer-un-espace.html">Louer un espace</a></li>
         <li><a href="atelier-rdv.html">Atelier : RDV</a></li>
         <li><a href="atelier-tarifs.html">Atelier : tarifs</a></li>
         <li><a href="bonus-reparation.html">Bonus réparation</a></li></ul></div>
@@ -179,10 +195,11 @@
           <li><a href="https://www.linkedin.com/company/coop%C3%A9rative-la-traction/" target="_blank" rel="noopener" aria-label="LinkedIn de La Traction (nouvel onglet)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16.5M8 7.6v.01M11.5 16.5v-6M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6v3.5"/></svg></a></li>
         </ul></div>
     </div>
-    <div class="legal">© 2026 La Traction, coopérative à Lille · <a href="mentions-legales.html">Mentions légales</a></div>
+    <div class="credits">Photos : La Traction · Site web créé par <a href="https://www.belletramestudio.com" target="_blank" rel="noopener">Belle trame Studio</a> · Hébergement éthique : <a href="https://www.infomaniak.com/fr" target="_blank" rel="noopener">Infomaniak</a></div>
+    <div class="legal">© 2026 La Traction, coopérative à Lille · <a href="mentions-legales.html">Mentions légales</a> · <a href="cgu.html">CGU</a></div>
   </div>
 </footer>
 
-<script src="js/main.js?v=20261123e"></script>
+<script src="js/main.js?v=20261202f"></script>
 </body>
 </html>
