@@ -3,125 +3,97 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact – La Traction</title>
-<meta name="description" content="Contactez La Traction, coopérative à Lille : formulaire, coordonnées et accès.">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<title>Prendre rendez-vous · Les petites Fivoises</title>
+<meta name="claude:search" content="Page de contact et de prise de rendez-vous d’un atelier de couture : bulles d’infos pratiques, bouton de réservation et formulaire.">
+<meta name="description" content="Prendre rendez-vous à l’atelier Les petites Fivoises, 19 passage de l’Internationale, Lille Fives.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-<script>document.documentElement.className+=" js"</script>
-<link rel="stylesheet" href="css/style.css?v=20261202f">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261214b">
 </head>
 <body>
-<a class="skip" href="#contenu">Aller au contenu</a>
-
-<header class="hdr" id="hdr">
-  <div class="wrap bar">
-    <a class="logo" href="index.html" aria-label="La Traction, accueil">
-      <img class="mag" src="img/logo-aimant.png" width="240" height="474" alt="">
-      <img class="mot" src="img/logo-mot.png" width="520" height="162" alt="la traction – un lieu pour créer, réparer, faire durer">
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
     </a>
-    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
     <nav class="nav" id="nav" aria-label="Navigation principale">
-      <ul>
-        <li class="has-sub">
-          <button class="sb" type="button" aria-expanded="false" aria-controls="sub-boutique">La boutique <span class="chev" aria-hidden="true">▾</span></button>
-          <ul class="sub" id="sub-boutique">
-            <li><a href="boutique.html">Présentation</a></li>
-            <li><a href="boutique-partenaires.html">Nos partenaires</a></li>
-            <li><a href="boutique-acces.html">S’y rendre</a></li>
-            <li><a href="louer-un-espace.html">Louer un espace</a></li>
-          </ul>
-        </li>
-        <li class="has-sub">
-          <button class="sb" type="button" aria-expanded="false" aria-controls="sub-atelier">L’atelier <span class="chev" aria-hidden="true">▾</span></button>
-          <ul class="sub" id="sub-atelier">
-            <li><a href="atelier-rdv.html">Prendre RDV</a></li>
-            <li><a href="atelier-tarifs.html">Tarifs</a></li>
-            <li><a href="bonus-reparation.html">Bonus réparation</a></li>
-          </ul>
-        </li>
-        <li class="has-sub">
-          <button class="sb" type="button" aria-expanded="false" aria-controls="sub-coop">La coopérative <span class="chev" aria-hidden="true">▾</span></button>
-          <ul class="sub" id="sub-coop">
-            <li><a href="cooperative.html">Qui sommes-nous</a></li>
-            <li><a href="actualites.html">Actualités</a></li>
-          </ul>
-        </li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
-      </ul>
-      <a class="cta" href="rejoindre.html">Rejoindre le collectif</a>
-      <ul class="social" aria-label="Réseaux sociaux">
-        <li><a href="https://www.instagram.com/la_traction_coop/" target="_blank" rel="noopener" aria-label="Instagram de La Traction (nouvel onglet)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" class="fill"/></svg></a></li>
-        <li><a href="https://www.linkedin.com/company/coop%C3%A9rative-la-traction/" target="_blank" rel="noopener" aria-label="LinkedIn de La Traction (nouvel onglet)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16.5M8 7.6v.01M11.5 16.5v-6M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6v3.5"/></svg></a></li>
-      </ul>
+      <ul><li><a class="lien" href="index.html">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html" aria-current="page">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
     </nav>
   </div>
 </header>
-
-<main id="contenu">
-<section class="phero cobalt" aria-labelledby="t-page">
-  <div class="wrap" data-speed=".06"><h1 id="t-page">Contact</h1><p>Une question, un projet, une envie de passer nous voir ? Écrivez-nous.</p></div>
-  <img class="phero-picto" src="img/logo-aimant.png" width="240" height="474" alt=""><svg class="phero-wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60C180 10 340 20 520 56S900 100 1100 60 1330 10 1440 40V100H0Z" fill="#FBF6EE"/></svg>
+<main>
+<section class="hero" aria-label="Photos de l’atelier">
+  <figure><img src="img/atelier.jpg" alt="L’atelier de couture"></figure>
+  <figure><img src="img/justine-patron.jpg" alt="Justine à la table de coupe"></figure>
 </section>
-<section class="sec"><div class="wrap grid2" data-speed=".035">
-  <div class="panel"><h3>Écrivez-nous</h3><form class="form" id="f-contact" data-mail="coop.latraction@gmail.com" data-subject="Message depuis le site La Traction" data-sent="s-contact" novalidate>
-  <div class="row2"><div class="field"><label for="nom">Nom</label><input id="nom" name="nom" type="text" required ><span class="err">Ce champ est obligatoire.</span></div><div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" required ><span class="err">Saisissez une adresse e-mail valide.</span></div></div>
-  <div class="field"><label for="sujet">Sujet</label><select id="sujet" name="sujet" required><option value="">Choisir…</option><option>Atelier couture et réparation textile</option><option>Boutique des créateurs</option><option>Adhésion et bénévolat</option><option>Autre</option></select><span class="err">Choisissez une option.</span></div>
-  <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea><span class="err">Ce champ est obligatoire.</span></div>
-  <p class="rgpd">Vos informations servent uniquement à vous répondre. <a href="mentions-legales.html#donnees">En savoir plus sur vos données</a>.</p>
-  <button class="btn" type="submit">Préparer mon message</button>
-</form><div class="sent" id="s-contact" role="status"><h3>Votre demande est prête</h3><p>Vérifiez le récapitulatif puis envoyez-le depuis votre messagerie.</p><pre></pre><a class="btn" href="#">Envoyer par e-mail</a><p style="margin:1rem 0 0">Le bouton ne s’ouvre pas ? Copiez ce texte et envoyez-le à <strong class="addr"></strong>.</p></div></div>
-  <div>
-    <div class="panel"><h3>Coordonnées</h3><p class="note">Téléphone à compléter par la coopérative.</p>
-      <dl class="dl"><dt>Adresse</dt><dd>19 passage de l’Internationale, 59800 Lille</dd><dt>E-mail</dt><dd><a href="mailto:coop.latraction@gmail.com">coop.latraction@gmail.com</a></dd><dt>Téléphone</dt><dd>[Numéro à compléter]</dd><dt>Horaires</dt><dd>Du mercredi au vendredi de 12 h à 19 h, samedi de 10 h à 19 h</dd><dt>Accès</dt><dd>Transports en commun : arrêt Marbrerie (ligne 1)</dd></dl></div>
-    <div class="map gmap" style="margin-top:1.5rem" data-src="https://www.google.com/maps?q=19%20passage%20de%20l%27Internationale%2C%2059800%20Lille&amp;output=embed">
-      <div class="gmap-ph">
-        <img src="img/logo-aimant.png" width="240" height="474" alt="">
-        <p><strong>19 passage de l’Internationale, 59800 Lille</strong></p>
-        <p class="gmap-note">La carte est fournie par Google Maps. En l’affichant, vous acceptez que Google dépose ses cookies.</p>
-        <p><button class="btn dark" type="button">Afficher la carte</button></p>
-        <p><a href="https://www.google.com/maps/search/?api=1&query=19%20passage%20de%20l%27Internationale%2C%2059800%20Lille" target="_blank" rel="noopener">Ouvrir dans Google Maps</a></p>
-      </div>
+<section class="zone-bulles" aria-labelledby="titre">
+  <img class="perso-gros" src="img/perso-couettes-vert-plein.png" alt="" aria-hidden="true" width="420" height="345">
+  <div class="wrap" style="position:relative">
+    <div class="bulle intro b-lilas queue-hg apparait">
+      <p class="baseline">Contact</p>
+      <h1 id="titre">On se rencontre à l’atelier ?</h1>
+      <p class="sous-ligne">Retouches, réparations et confection se font sur rendez-vous, du mercredi au vendredi, de 10 h à 18 h.</p>
+      <div class="actions" style="justify-content:center"><a class="btn btn-plein" href="https://cal.com/lespetitesfivoises" target="_blank" rel="noopener">Prendre rendez-vous</a></div>
     </div>
+  </div>
+</section>
+<section class="section" style="padding-top:24px" aria-labelledby="t-form"><div class="wrap contact-grille">
+  <div class="apparait">
+    <h2 id="t-form">Une question ? Écrivez-nous</h2>
+    <form class="form" data-form novalidate style="margin-top:28px">
+      <div class="rang"><label for="nom">Nom *<input id="nom" name="nom" autocomplete="name" required></label><label for="email">E-mail *<input id="email" name="email" type="email" autocomplete="email" required></label></div>
+      <label for="sujet">Sujet *<select id="sujet" name="sujet" required><option value="">Choisir…</option><option>Retouche</option><option>Réparation et Bonus Réparation</option><option>Confection sur mesure</option><option>Boutique ou carte cadeau</option><option>Autre question</option></select></label>
+      <label for="message">Message *<textarea id="message" name="message" required minlength="10"></textarea></label>
+      <label class="case" for="rgpd"><input id="rgpd" name="rgpd" type="checkbox" required> J’accepte que mes informations soient utilisées pour répondre à ma demande.</label>
+      <div><button class="btn btn-plein" type="submit">Envoyer</button></div>
+      <p class="etat" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="bulles">
+    <div class="bulle b-moutarde queue-bg apparait"><h3>L’atelier</h3><p>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille (Fives)</p></div>
+    <div class="bulle b-orange queue-bd apparait"><h3>Sur rendez-vous</h3><p>Du mercredi au vendredi, de 10 h à 18 h.<br>lespetitesfivoises@gmail.com</p></div>
   </div>
 </div></section>
 </main>
-
-<footer>
-  <div class="ft">
-    <div class="cols">
-      <div class="brand">
-        <img src="img/logo-mot.png" width="520" height="162" alt="la traction">
-        <address>Un lieu pour créer, réparer, faire durer.<br>19 passage de l’Internationale<br>59800 Lille<br><a href="mailto:coop.latraction@gmail.com">coop.latraction@gmail.com</a></address>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
       </div>
-      <div><h3>Explorer</h3><ul>
-        <li><a href="boutique.html">La boutique</a></li>
-        <li><a href="boutique-partenaires.html">Nos partenaires</a></li>
-        <li><a href="boutique-acces.html">S’y rendre</a></li>
-        <li><a href="louer-un-espace.html">Louer un espace</a></li>
-        <li><a href="atelier-rdv.html">Atelier : RDV</a></li>
-        <li><a href="atelier-tarifs.html">Atelier : tarifs</a></li>
-        <li><a href="bonus-reparation.html">Bonus réparation</a></li></ul></div>
-      <div><h3>La coopérative</h3><ul>
-        <li><a href="cooperative.html">Qui sommes-nous</a></li>
-        <li><a href="actualites.html">Actualités</a></li>
-        <li><a href="rejoindre.html">Rejoindre le collectif</a></li>
-        <li><a href="contact.html">Contact</a></li></ul></div>
-      <div><h3>Nous suivre</h3>
-        <ul class="social ft-social" aria-label="Réseaux sociaux">
-          <li><a href="https://www.instagram.com/la_traction_coop/" target="_blank" rel="noopener" aria-label="Instagram de La Traction (nouvel onglet)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" class="fill"/></svg></a></li>
-          <li><a href="https://www.linkedin.com/company/coop%C3%A9rative-la-traction/" target="_blank" rel="noopener" aria-label="LinkedIn de La Traction (nouvel onglet)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16.5M8 7.6v.01M11.5 16.5v-6M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6v3.5"/></svg></a></li>
-        </ul></div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
     </div>
-    <div class="credits">Photos : La Traction · Site web créé par <a href="https://www.belletramestudio.com" target="_blank" rel="noopener">Belle trame Studio</a> · Hébergement éthique : <a href="https://www.infomaniak.com/fr" target="_blank" rel="noopener">Infomaniak</a></div>
-    <div class="legal">© 2026 La Traction, coopérative à Lille · <a href="mentions-legales.html">Mentions légales</a></div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
   </div>
 </footer>
-
-<script src="js/main.js?v=20261202f"></script>
-<script src="js/forms.js?v=20261202f"></script>
+<script src="script.js?v=20261214b"></script>
 </body>
 </html>

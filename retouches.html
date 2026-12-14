@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retouches · Les petites Fivoises</title>
+<meta name="claude:search" content="Page de service d’un atelier de couture consacrée aux retouches : bulles colorées, étapes du rendez-vous et tableaux de prix.">
+<meta name="description" content="Retouches de vêtements à Lille Fives : ourlets, reprises de largeur, changements de fermeture, sur rendez-vous.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261214b">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul><li><a class="lien" href="index.html">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html" aria-current="page">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-label="Photos de l’atelier">
+  <figure><img src="img/jean-zip.jpg" alt="Changement de fermeture éclair sur un jean brodé"></figure>
+  <figure><img src="img/justine-machine.jpg" alt="Justine coud à la machine"></figure>
+</section>
+<section class="zone-bulles" aria-labelledby="titre">
+  <img class="perso-gros" src="img/perso-couettes-vert-plein.png" alt="" aria-hidden="true" width="420" height="345">
+  <div class="wrap" style="position:relative">
+    <div class="bulle intro b-moutarde queue-hg apparait">
+      <p class="baseline">Nos services</p>
+      <h1 id="titre">Retouches : le vêtement qui vous va vraiment</h1>
+      <p class="sous-ligne">Ourlets, reprises de largeur, changements de fermeture : ajustés à vous.</p>
+      <div class="actions" style="justify-content:center"><a class="btn btn-plein" href="https://cal.com/lespetitesfivoises" target="_blank" rel="noopener">Prendre rendez-vous</a></div>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:24px" aria-labelledby="t-etapes"><div class="wrap">
+  <div class="intro-texte apparait"><h2 id="t-etapes">Comment ça se passe ?</h2></div>
+  <div class="cartes">
+    <div class="carte apparait"><span class="num">1</span><h3>Je réserve</h3><p>Je prends rendez-vous en ligne, du mercredi au vendredi, entre 10 h et 18 h.</p></div>
+    <div class="carte apparait"><span class="num">2</span><h3>On épingle</h3><p>On regarde le vêtement ensemble et on vous propose un devis clair. Pensez à venir avec vos chaussures !</p></div>
+    <div class="carte apparait"><span class="num">3</span><h3>Je récupère</h3><p>Le travail est fait : je reviens chercher mon vêtement à l’atelier, sur rendez-vous.</p></div>
+  </div>
+</div></section>
+<section class="section" style="padding-top:0" aria-labelledby="t-prix"><div class="wrap">
+  <h2 id="t-prix" class="apparait">Tarifs des retouches</h2>
+  <div class="tarif-bloc apparait"><h3>Ourlets</h3><table class="tarifs-table"><colgroup><col style="width:62%"><col style="width:38%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th></tr></thead><tbody><tr><td>Pantalon / short large, fluide, à ourlet invisible, fente, revers</td><td class="prix">à partir de 20 €</td></tr><tr><td>Ourlet de rideau (selon longueur et matière)</td><td class="prix">15 € le mètre piqué</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Reprises de largeur (taille, ceinture)</h3><table class="tarifs-table"><colgroup><col style="width:62%"><col style="width:38%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th></tr></thead><tbody><tr><td>Pantalon, jupe, short…</td><td class="prix">à partir de 52,50 €</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Fermetures</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Zip de moins de 20 cm</td><td class="prix">à partir de 25 €</td><td class="bonus">− 8 €</td></tr><tr><td>Zip de plus de 20 cm</td><td class="prix">à partir de 30 €</td><td class="bonus">− 15 €</td></tr><tr><td>Zip de manteau</td><td class="prix">à partir de 60 €</td><td class="bonus">− 15 €</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Coutures défaites</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Tout vêtement, doublé ou non</td><td class="prix">à partir de 12 €</td><td class="bonus">− 6 €</td></tr></tbody></table></div>
+  <p class="mention">Bonus Réparation : montant déduit directement de votre facture pour les réparations éligibles (dispositif <a href="https://refashion.fr/bonus-reparation">Re_fashion</a>). Tarifs 2025 donnés à titre indicatif : le prix dépend du vêtement et de la matière, il est confirmé à l’atelier.</p>
+</div></section>
+</main>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
+      </div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js?v=20261214b"></script>
+</body>
+</html>
