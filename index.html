@@ -1,154 +1,184 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Les petites Fivoises · Retouche &amp; confection à Lille</title>
-<meta name="claude:search" content="Page d’accueil du site vitrine d’un atelier de couture à Lille : deux photos avec le logo blanc, bulles de dialogue colorées qui se superposent, filet pointillé avec ciseaux animés, texte et portrait, diaporama de réalisations sur fond vert, avis clients et pied de page crème.">
-<meta name="description" content="Les petites Fivoises, atelier de couture professionnelle à Lille Fives : retouches, réparations avec Bonus Réparation et confection sur mesure, sur rendez-vous.">
+<title>Petit Polisson, vestiaire brodé pour enfants</title>
+<meta name="description" content="Petit Polisson, des vêtements pour enfants à broder de leur prénom. Pulls, tee-shirts et bonnets éco-responsables.">
+<meta property="og:title" content="Petit Polisson, vestiaire brodé">
+<meta property="og:description" content="Des vêtements pour enfants, à broder du prénom de celui qui ne voudra plus les quitter.">
+<meta property="og:image" content="assets/img/hero.jpg">
+<link rel="icon" href="assets/img/symbole-cacao.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261214b">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header class="header" id="header">
-  <div class="wrap header-in">
-    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
-      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
-      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
-    </a>
-    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav class="nav" id="nav" aria-label="Navigation principale">
-      <ul><li><a class="lien" href="index.html" aria-current="page">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html">Boutique</a></li></ul>
-      <a class="btn btn-orange-plein" href="contact.html">Prendre rendez-vous</a>
-      <div class="nav-reseaux">
-        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
-        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-      </div>
-    </nav>
-  </div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<div class="bandeau">Chaque vêtement se brode à son prénom</div>
+
+<header class="entete">
+  <a href="#" class="entete__logo"><img src="assets/img/logo-cacao.svg" alt="Petit Polisson, vestiaire brodé" width="212" height="44"></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+  <nav id="menu" class="menu" aria-label="Menu principal">
+    <a href="#nouveautes">Pulls</a>
+    <a href="#nouveautes">Tee-shirts</a>
+    <a href="#nouveautes">Bonnets</a>
+    <a href="#cadeau">Cadeaux</a>
+    <a href="#histoire">Notre histoire</a>
+  </nav>
+  <a href="#atelier" class="panier" aria-label="Panier, vide">
+    <svg width="22" height="24" viewBox="0 0 22 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h18l-1 14H3z"/><path d="M7 10V6a4 4 0 0 1 8 0v4"/></svg>
+    <span>Panier (0)</span>
+  </a>
 </header>
-<main>
-<section class="hero hero-accueil" aria-label="Photos de l’atelier">
-  <figure><img src="img/woman-create.jpg" alt="Une couturière épingle un patron en papier sur un mannequin de couture"></figure>
-  <figure><img src="img/couturiere-machine.jpg" alt="Une couturière guide un tissu sous le pied de biche de sa machine"></figure>
-  <img class="hero-logo" src="img/logo-blanc.png" alt="Les petites Fivoises, retouche et confection" width="260" height="252">
-</section>
-<section class="grappe-zone" aria-labelledby="titre">
-  <span class="anneau anneau-droite" aria-hidden="true" data-vitesse="-0.12"></span>
-  <img class="perso-grappe" src="img/perso-couettes-vert-plein.png" alt="" aria-hidden="true" width="420" height="345">
-  <div class="grappe">
-    <div class="bl bl-lilas">
-      <img class="forme" src="img/bulle-lilas.png" alt="" aria-hidden="true">
-      <div class="txt">
-        <p class="baseline">Retouche &amp; confection à Fives</p>
-        <h1 id="titre">L’atelier où vos vêtements reprennent vie</h1>
-        <p class="sous-ligne">Virginie et Justine, couturières professionnelles, vous reçoivent sur rendez-vous.</p>
+
+<main id="contenu">
+
+  <section class="hero">
+    <img class="hero__img" src="assets/img/hero.jpg" alt="Enfant qui porte un dinosaure en tricot sur la tête" width="1400" height="1600">
+    <div class="hero__texte">
+      <h1 class="titre titre--xl">tout<br>commence<br>par un fil.</h1>
+      <p>Des vêtements pour enfants, à broder du prénom de celui qui ne voudra plus les quitter.</p>
+      <a href="#atelier" class="bouton">Broder un prénom</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="titre">son petit vestiaire</h2>
+    <div class="categories">
+      <a href="#nouveautes" class="categorie"><img src="assets/img/cat-pull.jpg" alt="" loading="lazy"><span>les pulls</span></a>
+      <a href="#nouveautes" class="categorie"><img src="assets/img/cat-tee.jpg" alt="" loading="lazy"><span>les tee shirts</span></a>
+      <a href="#nouveautes" class="categorie"><img src="assets/img/cat-bonnet.jpg" alt="" loading="lazy"><span>les bonnets</span></a>
+    </div>
+  </section>
+
+  <section id="atelier" class="atelier">
+    <div class="atelier__visuel">
+      <div class="apercu">
+        <img id="apercu-img" src="assets/img/pull-bleu.jpg" alt="Pull bleu brodé lison">
+        <div id="apercu-nom" class="apercu__nom">lison</div>
       </div>
     </div>
-    <div class="bl bl-moutarde">
-      <img class="forme" src="img/bulle-moutarde.png" alt="" aria-hidden="true">
-      <div class="txt">
-        <h2 class="h3">On se voit à l’atelier ?</h2>
-        <p>Du mercredi au vendredi, 10 h – 18 h, à La Loco.</p>
-        <a class="btn btn-sombre-plein" href="https://cal.com/lespetitesfivoises" target="_blank" rel="noopener">Prendre rendez-vous</a>
+    <div class="atelier__reglages">
+      <h2 class="titre titre--l">brodez son nom.</h2>
+      <div class="champ">
+        <label for="prenom">Son prénom ou son surnom</label>
+        <input id="prenom" type="text" maxlength="12" value="Lison" autocomplete="off">
       </div>
-    </div>
-    <div class="bl bl-vert">
-      <img class="forme" src="img/bulle-vert-orange.png" alt="" aria-hidden="true">
-      <div class="txt">
-        <h2 class="h3">Une idée de tenue ?</h2>
-        <p>Cérémonie ou quotidien : on étudie votre projet de confection sur mesure, au cas par cas.</p>
-      </div>
-    </div>
-    <div class="bl bl-orange">
-      <img class="forme" src="img/bulle-orange-vert.png" alt="" aria-hidden="true">
-      <div class="txt">
-        <h2 class="h3">Réparer plutôt que jeter ?</h2>
-        <p>Zip cassé, jean troué, doublure fatiguée : le Bonus Réparation est déduit de votre facture.</p>
-        <a class="logos-bonus" href="https://refashion.fr/bonus-reparation" target="_blank" rel="noopener" aria-label="Bonus Réparation, réparateur labellisé Re_fashion (site Re_fashion)">
-          <img src="img/bonus-reparation.png" alt="" width="420" height="230">
-          <img src="img/refashion-reparateur-labellise.png" alt="" width="300" height="300">
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-<div class="decoupe" aria-hidden="true">
-  <svg class="ciseaux" viewBox="0 0 64 40"><g class="lame-haut"><path d="M30 20 L62 9" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" fill="none"/><circle cx="14" cy="11" r="8.5" stroke="currentColor" stroke-width="3.2" fill="none"/><path d="M21 15 L30 20" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></g><g class="lame-bas"><path d="M30 20 L62 31" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" fill="none"/><circle cx="14" cy="29" r="8.5" stroke="currentColor" stroke-width="3.2" fill="none"/><path d="M21 25 L30 20" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></g><circle cx="30" cy="20" r="2.4" fill="currentColor"/></svg>
-</div>
-<section class="texte-portrait" aria-labelledby="t-savoir">
-  <div class="tp-texte">
-    <img class="perso-bord" src="img/perso-carre-vert.png" alt="" aria-hidden="true" width="420" height="391" data-vitesse="-0.08">
-    <p class="baseline">Notre savoir-faire</p>
-    <h2 id="t-savoir" class="apparait">Plus qu’un ourlet : des dizaines de savoir-faire !</h2>
-    <p class="chapo apparait">Justine, diplômée fabricante de vêtement sur mesure, et Virginie, couturière professionnelle, prennent soin de vos vêtements comme des leurs.</p>
-    <ul class="liste cascade">
-      <li>Ourlets de pantalon, de jupe et de rideau</li>
-      <li>Reprises de largeur et coutures défaites</li>
-      <li>Fermetures éclair, trous, accrocs et doublures</li>
-      <li>Confection sur mesure, du quotidien à la cérémonie</li>
-    </ul>
-    <div class="actions"><a class="btn btn-plein" href="tarifs.html">Voir les tarifs</a><a class="btn btn-sombre" href="atelier.html">L’atelier</a></div>
-  </div>
-  <figure class="tp-photo"><img src="img/justine-patron.jpg" alt="Portrait de Justine qui trace un patron à l’atelier, un mètre ruban autour du cou" loading="lazy" data-vitesse="0.05"></figure>
-</section>
-<section class="realisations" aria-labelledby="t-reals">
-  <span class="anneau anneau-gauche" aria-hidden="true" data-vitesse="-0.1"></span>
-  <div class="wrap"><div class="intro-texte apparait"><p class="baseline">Réalisations &amp; services</p><h2 id="t-reals">Fait main, à l’atelier</h2></div></div>
-  <div class="defile" tabindex="0" aria-label="Diaporama des réalisations, défilement automatique ; survolez pour le mettre en pause">
-    <div class="piste"><figure class="polaroid" style="--r:-4deg"><img src="img/cape.jpg" alt="Cape à col claudine, confection sur mesure" loading="lazy" width="320" height="380"><figcaption>Confection · cape de cérémonie</figcaption></figure><figure class="polaroid" style="--r:3deg"><img src="img/jean-zip.jpg" alt="Jean brodé dont la fermeture éclair est changée" loading="lazy" width="320" height="380"><figcaption>Réparation · fermeture de jean</figcaption></figure><figure class="polaroid" style="--r:-2deg"><img src="img/justine-machine.jpg" alt="Justine coud à la machine" loading="lazy" width="320" height="380"><figcaption>Retouche · à la machine</figcaption></figure><figure class="polaroid" style="--r:4deg"><img src="img/carte-cadeau.jpg" alt="Carte cadeau des petites Fivoises" loading="lazy" width="320" height="380"><figcaption>Boutique · carte cadeau</figcaption></figure><figure class="polaroid" style="--r:-3deg"><img src="img/atelier.jpg" alt="L’atelier, sa machine et ses mannequins" loading="lazy" width="320" height="380"><figcaption>L’atelier · La Loco, Fives</figcaption></figure><figure class="polaroid" style="--r:2deg"><img src="img/tote-bag.jpg" alt="Tote bag des petites Fivoises" loading="lazy" width="320" height="380"><figcaption>Boutique · tote bag</figcaption></figure><figure class="polaroid" style="--r:-5deg"><img src="img/couturiere-machine.jpg" alt="Mains qui guident un tissu sous le pied de biche" loading="lazy" width="320" height="380"><figcaption>Retouche · couture soignée</figcaption></figure><div class="doublon" aria-hidden="true"><figure class="polaroid" style="--r:-4deg"><img src="img/cape.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>Confection · cape de cérémonie</figcaption></figure><figure class="polaroid" style="--r:3deg"><img src="img/jean-zip.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>Réparation · fermeture de jean</figcaption></figure><figure class="polaroid" style="--r:-2deg"><img src="img/justine-machine.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>Retouche · à la machine</figcaption></figure><figure class="polaroid" style="--r:4deg"><img src="img/carte-cadeau.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>Boutique · carte cadeau</figcaption></figure><figure class="polaroid" style="--r:-3deg"><img src="img/atelier.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>L’atelier · La Loco, Fives</figcaption></figure><figure class="polaroid" style="--r:2deg"><img src="img/tote-bag.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>Boutique · tote bag</figcaption></figure><figure class="polaroid" style="--r:-5deg"><img src="img/couturiere-machine.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>Retouche · couture soignée</figcaption></figure></div></div>
-  </div>
-  <div class="wrap"><div class="intro-texte apparait reals-texte">
-    <p class="grand">Retouches, réparations, confection sur mesure et créations pour toute la famille.</p>
-    <p class="chapo">Chaque pièce est cousue à l’atelier de Fives, avec des finitions professionnelles.</p>
-    <div class="actions" style="justify-content:center"><a class="btn btn-clair" href="retouches.html">Nos services</a><a class="btn btn-clair" href="boutique.html">La boutique</a></div>
-  </div></div>
-</section>
-<section class="avis" aria-labelledby="titre-avis">
-  <span class="anneau" aria-hidden="true" style="width:240px;height:240px;border-width:38px;left:-120px;top:40px" data-vitesse="-0.08"></span>
-  <div class="wrap">
-    <div class="intro-texte apparait"><p class="baseline">Avis clients</p><h2 id="titre-avis">Elles sont reparties ravies</h2></div>
-    <div class="avis-grille">
-      <article class="bulle b-moutarde queue-bg apparait"><p class="quoi">Transformation</p><p class="qui">Sophie</p><p>Ravie de la transformation de son duffle-coat, elle remercie Virginie pour ses idées et ses conseils.</p></article>
-      <article class="bulle b-lilas queue-bg apparait"><p class="quoi">Retouches</p><p class="qui">Bérangère</p><p>Deux jeans repris, un ourlet et une fermeture : un résultat parfait, avec des solutions adaptées.</p></article>
-      <article class="bulle b-orange queue-bd apparait"><p class="quoi">Réparation</p><p class="qui">Gaëlle</p><p>Les doublures de deux vestes réparées, un devis clair et le Bonus Réparation déduit.</p></article>
-    </div>
-  </div>
-</section>
-</main>
-<footer class="footer">
-  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
-  <div class="wrap">
-    <div class="footer-in">
-      <div class="footer-marque">
-        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
-        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
-      </div>
-      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
-      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
-      <div>
-        <h3>Contact</h3>
-        <address>
-          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
-          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
-          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
-        </address>
-        <div class="reseaux">
-          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+      <fieldset class="champ">
+        <legend>Le vêtement</legend>
+        <div class="choix" data-groupe="article">
+          <button type="button" class="pastille-texte" data-valeur="pull" aria-pressed="true">Pull</button>
+          <button type="button" class="pastille-texte" data-valeur="tee" aria-pressed="false">Tee-shirt</button>
+          <button type="button" class="pastille-texte" data-valeur="bonnet" aria-pressed="false">Bonnet</button>
         </div>
+      </fieldset>
+      <div class="couleurs">
+        <fieldset class="champ">
+          <legend>Sa couleur</legend>
+          <div class="choix" data-groupe="couleur">
+            <button type="button" class="pastille" data-valeur="bleu" aria-label="Bleu" aria-pressed="true" style="--c:#9ED2EA"></button>
+            <button type="button" class="pastille" data-valeur="creme" aria-label="Crème" aria-pressed="false" style="--c:#FAF1DE"></button>
+            <button type="button" class="pastille" data-valeur="cacao" aria-label="Cacao" aria-pressed="false" style="--c:#301918"></button>
+          </div>
+        </fieldset>
+        <fieldset class="champ">
+          <legend>Le fil</legend>
+          <div class="choix" data-groupe="fil">
+            <button type="button" class="pastille" data-valeur="creme" aria-label="Fil crème" aria-pressed="true" style="--c:#FAF1DE"></button>
+            <button type="button" class="pastille" data-valeur="bleu" aria-label="Fil bleu" aria-pressed="false" style="--c:#9ED2EA"></button>
+            <button type="button" class="pastille" data-valeur="cacao" aria-label="Fil cacao" aria-pressed="false" style="--c:#301918"></button>
+            <button type="button" class="pastille" data-valeur="jaune" aria-label="Fil jaune" aria-pressed="false" style="--c:#F6CE7C"></button>
+          </div>
+        </fieldset>
+      </div>
+      <button type="button" class="bouton">Ajouter au panier, [PRIX]</button>
+    </div>
+  </section>
+
+  <section id="nouveautes" class="section">
+    <h2 class="titre">les petits nouveaux</h2>
+    <div class="produits">
+      <a href="#atelier" class="produit"><img src="assets/img/pull-bleu.jpg" alt="Pull bleu" loading="lazy"><strong>Le pull des cabanes</strong><span>Bleu, prénom brodé</span><span>[PRIX]</span></a>
+      <a href="#atelier" class="produit"><img src="assets/img/tee-creme.jpg" alt="Tee-shirt crème" loading="lazy"><strong>Le tee-shirt des flaques</strong><span>Crème, prénom brodé</span><span>[PRIX]</span></a>
+      <a href="#atelier" class="produit"><img src="assets/img/bonnet-cacao.jpg" alt="Bonnet cacao" loading="lazy"><strong>Le bonnet du détective</strong><span>Cacao, prénom brodé</span><span>[PRIX]</span></a>
+      <a href="#atelier" class="produit"><img src="assets/img/pull-creme.jpg" alt="Pull crème" loading="lazy"><strong>Le pull des dimanches</strong><span>Crème, prénom brodé</span><span>[PRIX]</span></a>
+    </div>
+  </section>
+
+  <section id="cadeau" class="cadeau">
+    <div class="cadeau__carte">
+      <img src="assets/img/boite.jpg" alt="Boîte bleue ouverte, pull plié et carte au prénom de Lison" loading="lazy">
+      <div class="cadeau__texte">
+        <h2 class="titre titre--m">un cadeau<br>rien que pour lui.</h2>
+        <p>Une naissance, un anniversaire, un petit frère qui arrive. On plie le vêtement dans notre papier à motif «&nbsp;ss&nbsp;» et on glisse une carte à son prénom.</p>
+        <a href="#atelier" class="bouton">Offrir un vêtement brodé</a>
       </div>
     </div>
-    <div class="footer-bas">
-      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
-      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+  </section>
+
+  <section class="section">
+    <h2 class="titre">pourquoi un polisson</h2>
+    <div class="raisons">
+      <div class="raison">
+        <svg viewBox="0 0 80 64" width="100" height="80" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M62 6L30 46c-2 3-6 2-5-1z"/><path d="M29 42l3-4"/><path stroke="#3C8DB3" d="M30 41C20 50 14 40 8 46s4 14 12 9 14-2 20 1 12 3 18-3"/></svg>
+        <h3>Brodé pour un seul enfant</h3>
+        <p>Un prénom, un surnom ou un mot que seule la famille comprend.</p>
+      </div>
+      <div class="raison">
+        <svg viewBox="0 0 80 64" width="100" height="80" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M28 10c3 6 21 6 24 0l14 7-5 13-7-3v29H26V27l-7 3-5-13z"/><path stroke="#3C8DB3" stroke-dasharray="4 4" d="M31 36h18M31 49h18"/></svg>
+        <h3>Pensé de façon responsable</h3>
+        <p>[Votre engagement : matière, label, lieu de fabrication.]</p>
+      </div>
+      <div class="raison">
+        <svg viewBox="0 0 80 64" width="100" height="80" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12c2 4 12 4 14 0l8 4-3 8-4-2v16H21V22l-4 2-3-8z"/><path d="M46 26c2 3 10 3 12 0l8 4-3 8-4-2v18H45V36l-4 2-2-5"/><path stroke="#3C8DB3" stroke-dasharray="4 4" d="M40 8c10-5 18 0 20 10"/><path stroke="#3C8DB3" d="M56 14l4 5 4-5"/></svg>
+        <h3>Fait pour être transmis</h3>
+        <p>On le porte beaucoup, on le garde longtemps, puis on le passe au suivant.</p>
+      </div>
     </div>
+  </section>
+
+  <section id="histoire" class="histoire">
+    <img src="assets/img/croquis.jpg" alt="Croquis : un fil et une aiguille tracent les deux s de polisson" loading="lazy">
+    <div class="histoire__texte">
+      <h2 class="titre titre--g">deux lettres,<br>un seul fil.</h2>
+      <p>Au milieu de «&nbsp;polisson&nbsp;», deux «&nbsp;s&nbsp;» se tiennent côte à côte, comme deux points de couture. Ce petit signe dit ce que nous faisons&nbsp;: relier un vêtement à un enfant, et un enfant à ses souvenirs.</p>
+      <a href="#histoire" class="bouton">Lire notre histoire</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="pied__haut">
+    <img src="assets/img/symbole-cacao.svg" alt="" width="150" height="83">
+    <nav class="pied__liens" aria-label="Boutique">
+      <a href="#nouveautes">Pulls</a><a href="#nouveautes">Tee-shirts</a><a href="#nouveautes">Bonnets</a><a href="#cadeau">Cadeaux</a>
+    </nav>
+    <nav class="pied__liens" aria-label="Informations">
+      <a href="#histoire">Notre histoire</a><a href="#">Guide des tailles</a><a href="#">Livraison et retours</a><a href="#">Nous écrire</a>
+    </nav>
+    <form class="lettre" id="lettre">
+      <h2 class="titre titre--s">gardons le fil.</h2>
+      <label for="mail">Les nouveautés et les idées cadeaux, par e-mail</label>
+      <div class="lettre__ligne">
+        <input id="mail" type="email" placeholder="Votre adresse e-mail" required>
+        <button type="submit" class="bouton">S’inscrire</button>
+      </div>
+      <p class="lettre__merci" id="merci" hidden>Merci, c’est noté&nbsp;!</p>
+    </form>
+  </div>
+  <div class="pied__bas">
+    <span>www.petitpolisson.com</span>
+    <span>Mentions légales</span>
+    <span>@petitpolisson</span>
+    <span>Création&nbsp;: Belle Trame Studio</span>
   </div>
 </footer>
-<script src="script.js?v=20261214b"></script>
+
+<script src="js/script.js"></script>
 </body>
 </html>
